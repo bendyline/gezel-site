@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e2b-q4 · llama.cpp | General capability | 17/33 (52%) | 211.2 tok/s | 13910.4 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e2b-q4 · llama.cpp | Office and knowledge work | 13/39 (33%) | 214.6 tok/s | 12734.4 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e2b-q4 · llama.cpp | Engineering work | 4/30 (13%) | 186.1 tok/s | 12010.2 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e2b-q4 · llama.cpp | Complex workflows | 6/27 (22%) | 183.9 tok/s | 10199.8 tok/s |
 | [2026-10-25 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-10-25-m5max-bolt-five/) | gemma4-e2b-q4 · MLX | General capability | 14/33 (42%) | 115.5 tok/s | — |
 | [2026-08-22 · Mac · Apple M4 Max](https://gezel.com/docs/model-scorecard/2026-08-22-mac-apple-m4-max/) | gemma4-e2b-q4 · MLX | General capability | 17/33 (52%) | 144.1 tok/s | 2574.0 tok/s |
 | [2026-08-22 · Mac · Apple M4 Max](https://gezel.com/docs/model-scorecard/2026-08-22-mac-apple-m4-max/) | gemma4-e2b-q4 · MLX | Office and knowledge work | 16/39 (41%) | 144.1 tok/s | 2574.0 tok/s |

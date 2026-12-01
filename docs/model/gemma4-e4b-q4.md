@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e4b-q4 · llama.cpp | General capability | 27/33 (82%) | 124.9 tok/s | 4269.8 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e4b-q4 · llama.cpp | Office and knowledge work | 36/39 (92%) | 125.7 tok/s | 4234.2 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e4b-q4 · llama.cpp | Engineering work | 17/30 (57%) | 125.2 tok/s | 3961.8 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-e4b-q4 · llama.cpp | Complex workflows | 12/27 (44%) | 118.3 tok/s | 4279.2 tok/s |
 | [2026-10-25 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-10-25-m5max-bolt-five/) | gemma4-e4b-q4 · MLX | General capability | 26/33 (79%) | 79.0 tok/s | — |
 | [2026-10-20 · rtx5070ti-core-continuation-64k](https://gezel.com/docs/model-scorecard/2026-10-20-rtx5070ti-core-continuation-64k/) | gemma4-e4b-q4 · llama.cpp | General capability | 20/26 (some tasks run 2× — count not rate) | 191.4 tok/s | 4483.2 tok/s |
 | [2026-10-20 · rtx5070ti-core-original-64k](https://gezel.com/docs/model-scorecard/2026-10-20-rtx5070ti-core-original-64k/) (partial) | gemma4-e4b-q4 · llama.cpp | General capability | 5/7 (some tasks run once — count not rate) | 204.3 tok/s | 4444.4 tok/s |

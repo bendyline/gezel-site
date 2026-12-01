@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | nemotron3.5-bolt-e4b-q4 · llama.cpp | General capability | 24/33 (73%) | 110.2 tok/s | 4107.2 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | nemotron3.5-bolt-e4b-q4 · llama.cpp | Office and knowledge work | 27/39 (69%) | — | — |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | nemotron3.5-bolt-e4b-q4 · llama.cpp | Engineering work | 18/30 (60%) | 104.9 tok/s | 3873.2 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | nemotron3.5-bolt-e4b-q4 · llama.cpp | Complex workflows | 10/27 (37%) | 98.3 tok/s | 3398.5 tok/s |
 | [2026-10-25 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-10-25-m5max-bolt-five/) | nemotron3.5-bolt-e4b-q4 · llama.cpp | General capability | 26/33 (79%) | 72.0 tok/s | 2514.0 tok/s |
 
 ## Docbench

@@ -23,6 +23,14 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | General capability | 32/33 (97%) | 39.9 tok/s | 841.4 tok/s |
+| [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | Office and knowledge work | 37/39 (95%) | 38.7 tok/s | 839.4 tok/s |
+| [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | Engineering work | 29/30 (97%) | 36.9 tok/s | 844.0 tok/s |
+| [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | Complex workflows | 26/27 (96%) | 32.7 tok/s | 801.0 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | qwen3.8-27b-q4 · llama.cpp | General capability | 33/33 (100%) | 37.3 tok/s | 861.2 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | qwen3.8-27b-q4 · llama.cpp | Office and knowledge work | 37/39 (95%) | 34.0 tok/s | 834.7 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | qwen3.8-27b-q4 · llama.cpp | Engineering work | 29/30 (97%) | 32.2 tok/s | 841.7 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | qwen3.8-27b-q4 · llama.cpp | Complex workflows | 24/27 (89%) | 30.0 tok/s | 799.6 tok/s |
 | [2026-11-03 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-11-03-m5max-fixed-paired/) (partial) | qwen3.8-27b-q4 · MLX | General capability | 10/11 (some tasks run once — count not rate) | 34.0 tok/s | 574.0 tok/s (observed) |
 | [2026-11-03 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-11-03-m5max-fixed-paired/) (partial) | qwen3.8-27b-q4 · llama.cpp | General capability | 11/11 (some tasks run once — count not rate) | 35.9 tok/s | 449.2 tok/s |
 | [2026-11-03 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-11-03-m5max-fixed-paired/) (partial) | qwen3.8-27b-q4 · MLX | Office and knowledge work | 6/7 (some tasks run once — count not rate) | 34.0 tok/s | 743.0 tok/s (observed) |

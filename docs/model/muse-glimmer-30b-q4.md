@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | muse-glimmer-30b-q4 · llama.cpp | General capability | 32/33 (97%) | 35.0 tok/s | 925.5 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | muse-glimmer-30b-q4 · llama.cpp | Office and knowledge work | 39/39 (100%) | 34.4 tok/s | 906.1 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | muse-glimmer-30b-q4 · llama.cpp | Engineering work | 29/30 (97%) | 35.8 tok/s | 874.3 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | muse-glimmer-30b-q4 · llama.cpp | Complex workflows | 21/27 (78%) | 31.7 tok/s | 875.5 tok/s |
 | [2026-09-08 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-07-dgx-spark-class/) | muse-glimmer-30b-q4 · llama.cpp | General capability | 27/33 (82%) | 12.4 tok/s | 932.0 tok/s |
 | [2026-09-08 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-07-dgx-spark-class/) | muse-glimmer-30b-q4 · llama.cpp | Office and knowledge work | 28/39 (72%) | 12.4 tok/s | 932.0 tok/s |
 | [2026-09-08 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-07-dgx-spark-class/) | muse-glimmer-30b-q4 · llama.cpp | Engineering work | 13/30 (43%) | 12.3 tok/s | 930.0 tok/s |

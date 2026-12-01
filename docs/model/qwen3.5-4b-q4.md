@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-4b-q4 · llama.cpp | General capability | 18/33 (55%) | 44.0 tok/s | 2452.4 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-4b-q4 · llama.cpp | Office and knowledge work | 32/39 (82%) | 38.6 tok/s | 2428.8 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-4b-q4 · llama.cpp | Engineering work | 23/30 (77%) | 38.7 tok/s | 2192.2 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-4b-q4 · llama.cpp | Complex workflows | 11/27 (41%) | 38.6 tok/s | 2034.3 tok/s |
 | [2026-10-20 · rtx5070ti-core-continuation-64k](https://gezel.com/docs/model-scorecard/2026-10-20-rtx5070ti-core-continuation-64k/) | qwen3.5-4b-q4 · llama.cpp | General capability | 15/26 (some tasks run 2× — count not rate) | 113.1 tok/s | 3745.8 tok/s |
 | [2026-10-20 · rtx5070ti-core-original-64k](https://gezel.com/docs/model-scorecard/2026-10-20-rtx5070ti-core-original-64k/) (partial) | qwen3.5-4b-q4 · llama.cpp | General capability | 3/7 (some tasks run once — count not rate) | 126.2 tok/s | 3645.0 tok/s |
 | [2026-09-04 · win32 · AMD Ryzen 9 7950X3D 16-Core Processor](https://gezel.com/docs/model-scorecard/2026-09-04-win32-amd-ryzen-9-7950x3d-16-core-proces/) | qwen3.5-4b-q4 · llama.cpp | General capability | 16/33 (48%) | 153.0 tok/s | 3349.0 tok/s |

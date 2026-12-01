@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-2b-q4 · llama.cpp | General capability | 8/33 (24%) | 211.2 tok/s | 8616.7 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-2b-q4 · llama.cpp | Office and knowledge work | 11/39 (28%) | 200.4 tok/s | 8452.6 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-2b-q4 · llama.cpp | Engineering work | 6/30 (20%) | 194.8 tok/s | 7528.2 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-2b-q4 · llama.cpp | Complex workflows | 4/27 (15%) | 179.9 tok/s | 7019.0 tok/s |
 | [2026-09-04 · win32 · AMD Ryzen 9 7950X3D 16-Core Processor](https://gezel.com/docs/model-scorecard/2026-09-04-win32-amd-ryzen-9-7950x3d-16-core-proces/) | qwen3.5-2b-q4 · llama.cpp | General capability | 6/33 (18%) | 203.3 tok/s | 7605.0 tok/s |
 | [2026-09-04 · win32 · AMD Ryzen 9 7950X3D 16-Core Processor](https://gezel.com/docs/model-scorecard/2026-09-04-win32-amd-ryzen-9-7950x3d-16-core-proces/) | qwen3.5-2b-q4 · llama.cpp | Office and knowledge work | 20/39 (51%) | 203.3 tok/s | 7605.0 tok/s |
 | [2026-08-22 · Mac · Apple M4 Max](https://gezel.com/docs/model-scorecard/2026-08-22-mac-apple-m4-max/) | qwen3.5-2b-q4 · MLX | General capability | 9/33 (27%) | 155.3 tok/s | 3084.0 tok/s |

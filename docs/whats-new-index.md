@@ -4,6 +4,7 @@ Gezel changes often. This section is the running record of those changes, one ar
 
 ## Recent releases
 
+- **[1.26335 — 1 December 2026](https://gezel.com/docs/whats-new/1.26335/)** — Google data kept on this computer until you allow cloud AI, tasks that stay on your Default model, Recent work on Home, documents in the phone app, and three new models.
 - **[1.26326 — 22 November 2026](https://gezel.com/docs/whats-new/1.26326/)** — Projects that follow web pages, links Gezel saves and reads, pages that use 3D and chart libraries offline, calendars without a developer app, and tighter agent shells.
 - **[1.26320 — 16 November 2026](https://gezel.com/docs/whats-new/1.26320/)** — Faster prompts and loading for local models on PCs with a graphics card, Mac updates that restart by themselves, and a document View menu that holds everywhere.
 - **[1.26317 — 13 November 2026](https://gezel.com/docs/whats-new/1.26317/)** — Reports checked once more before they are handed in, views that keep your place, project icons you can draw or upload, and a scorecard for document work.
@@ -15,7 +16,6 @@ Gezel changes often. This section is the running record of those changes, one ar
 - **[1.26279 — 6 October 2026](https://gezel.com/docs/whats-new/1.26279/)** — One Activity panel for everything going on, gezels that cite their sources, Mac chats that go ahead of background work, and catalog searches that find the right page.
 - **[1.26275 — 2 October 2026](https://gezel.com/docs/whats-new/1.26275/)** — Quicker follow-ups from local models, reviews that really send work back, diagrams in Word, and read-only projects that stay read-only.
 - **[1.26274 — 1 October 2026](https://gezel.com/docs/whats-new/1.26274/)** — Craftbook tasks that stall far less, finished work handed back as a file you can open, whole replies read aloud, and fewer off-topic passages in chat.
-- **[1.26273 — 30 September 2026](https://gezel.com/docs/whats-new/1.26273/)** — Start a craftbook from your message, get finished work back with its sums checked, search seventeen Wikipedia shelves offline, and let one gezel carry a whole task.
 
 ## Updating
 

@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-9b-q4 · llama.cpp | General capability | 26/33 (79%) | — | — |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-9b-q4 · llama.cpp | Office and knowledge work | 31/38 (82%) | 58.5 tok/s | 2164.6 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-9b-q4 · llama.cpp | Engineering work | 26/30 (87%) | 58.2 tok/s | 2001.4 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | qwen3.5-9b-q4 · llama.cpp | Complex workflows | 14/27 (52%) | 58.3 tok/s | 1948.3 tok/s |
 | [2026-10-25 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-10-25-m5max-bolt-five/) | qwen3.5-9b-q4 · MLX | General capability | 21/33 (64%) | 63.5 tok/s | — |
 | [2026-10-20 · rtx5070ti-core-continuation-64k](https://gezel.com/docs/model-scorecard/2026-10-20-rtx5070ti-core-continuation-64k/) | qwen3.5-9b-q4 · llama.cpp | General capability | 20/26 (some tasks run 2× — count not rate) | 77.3 tok/s | 2468.4 tok/s |
 | [2026-10-20 · rtx5070ti-core-original-64k](https://gezel.com/docs/model-scorecard/2026-10-20-rtx5070ti-core-original-64k/) (partial) | qwen3.5-9b-q4 · llama.cpp | General capability | 4/7 (some tasks run once — count not rate) | 83.9 tok/s | 2428.4 tok/s |

@@ -658,6 +658,35 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
           var r = findQuote(demoQuotes.records, input), change = removeLine(r.fields.lines || [], input);
           return demoView(reprice(r, change.lines, change.note));
         }
+function quoteCopy(record) {
+  var f = record.fields, t = quoteTotals(record);
+  function text(value) {
+    return String(value || '').replace(/[\r\n]+/g, ' ').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+      .replace(/[\\`*_{}\[\]()#+.!|~-]/g, function (c) { return '\\' + c; });
+  }
+  var rows = ['# ' + text(f.title), '', '**Quote ' + text(record.id) + '**', ''];
+  if (f.client) rows.push('Prepared for ' + text(f.client), '');
+  if (f.contact) rows.push('Contact · ' + text(f.contact), '');
+  if (f.site) rows.push('Site · ' + text(f.site), '');
+  rows.push('| Item | Quantity | Unit price | Amount |', '| --- | ---: | ---: | ---: |');
+  (f.lines || []).forEach(function (line) {
+    rows.push('| ' + [text(line.description), text(qtyText(line.qty, line.unit)), money(line.rateCents), money(line.amountCents)].join(' | ') + ' |');
+  });
+  rows.push('', 'Subtotal · ' + money(t.subtotal), '', 'Tax · ' + money(t.tax), '', '**Total · ' + money(t.total) + '**');
+  if (f.validUntil) rows.push('', 'Valid until ' + text(f.validUntil));
+  return rows.join('\n') + '\n';
+}
+
+        var demoCopies = {};
+        function demoExport(input) {
+          var r = findQuote(demoQuotes.records, input), at = new Date().toISOString();
+          var path = 'Quote exports/' + r.id + '-' + Date.now() + '-' + Math.random().toString(36).slice(2) + '.md';
+          demoCopies[path] = quoteCopy(r);
+          var f = r.fields;
+          (f.exports || (f.exports = [])).push({ path: path, at: at, title: f.title, totalCents: quoteTotals(r).total });
+          touch(r, 'Exported a copy of ' + f.title + '.');
+          return demoView('Exported a copy of ' + f.title + '.');
+        }
         function demoSend(input) {
           var r = findQuote(demoQuotes.records, input), title = r.fields.title;
           acted = r.id;
@@ -727,6 +756,7 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
             page_add_quote_line: demoAddLine,
             add_quote_line: demoAddLine,
             remove_quote_line: demoRemoveLine,
+            page_export_quote: demoExport,
             page_send_quote: demoSend,
             send_quote: demoSend,
             page_log_quote_follow_up: demoFollowUp,
@@ -792,8 +822,35 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
           var f = r.fields, t = quoteTotals(r), lines = f.lines || [];
           document.getElementById('b-title').textContent = f.title;
           document.getElementById('b-meta').textContent = [f.client && fold(f.title).indexOf(fold(f.client)) < 0 ? f.client : '', f.contact, f.site, r.status === 'sent' && f.sentAt ? 'sent ' + niceDate(f.sentAt) + ', valid until ' + niceDate(f.validUntil) : r.status, !isOpen(r) && f.closedAt ? niceDate(f.closedAt) : ''].filter(Boolean).join(' · ');
+          if (lines.length) {
+            var exportKey = el('button', 'Export quote copy', 'key');
+            exportKey.type = 'button';
+            exportKey.onclick = function () {
+              exportKey.disabled = true;
+              gezel.tools.invoke('page_export_quote', {id:r.id}).then(loadQuotes).catch(reportAppError).finally(function () { exportKey.disabled = false; });
+            };
+            keys.append(exportKey);
+          }
+          if (Array.isArray(f.exports) && f.exports.length) {
+            var copies = el('details'), caption = el('summary', 'Exported copies (' + f.exports.length + ')');
+            copies.append(caption);
+            f.exports.slice().reverse().forEach(function (copy, index) {
+              var open = el('button', 'Version ' + (f.exports.length - index) + ' · ' + money(copy.totalCents) + ' · ' + new Date(copy.at).toLocaleString(), 'key');
+              open.type = 'button';
+              open.onclick = function () {
+                if (demoMode) {
+                  var preview = el('pre', demoCopies[copy.path]);
+                  copies.querySelector('pre')?.remove();
+                  copies.append(preview);
+                } else gezel.data.open(copy.path).catch(reportAppError);
+              };
+              copies.append(open);
+            });
+            keys.append(copies);
+            document.getElementById('b-meta').textContent += ' · Last exported ' + new Date(f.exports[f.exports.length - 1].at).toLocaleString();
+          }
           if (isOpen(r)) keys.append(rowKey('Add a line', 'add_quote_line', { id: r.id }, 'Add a line to ' + f.title));
-          if (r.status === 'draft') keys.append(rowKey('Mark sent', 'send_quote', { id: r.id }, 'Mark ' + f.title + ' sent'));
+          if (r.status === 'draft') keys.append(rowKey('Mark as sent', 'send_quote', { id: r.id }, 'Mark ' + f.title + ' sent'));
           if (!lines.length) { var tr0 = el('tr'), td0 = el('td', 'No lines yet. Add the labor and materials.', 'empty'); td0.colSpan = 5; tr0.append(td0); body.append(tr0); }
           lines.forEach(function (l) {
             var tr = el('tr'), name = el('td');

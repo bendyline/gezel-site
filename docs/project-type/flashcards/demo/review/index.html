@@ -237,6 +237,7 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
         <textarea id="forge-notes" maxlength="3000" aria-label="Notes to turn into cards"></textarea>
         <div class="actions"><button type="button" id="forge-go">Make cards</button></div>
         <p id="forge-status" role="status"></p>
+        <button type="button" id="forge-practice" class="app-primary" hidden>Practice cards</button>
       </section>
       <section class="deck-library" id="cards-section"><h2>All cards</h2><ul id="deck-library"></ul></section>
     </main>
@@ -288,7 +289,7 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
             return demoDeck.cards.find(function (c) { return c.id === id; }) || null;
           }
           function addCards(input) {
-            var added = 0;
+            var added = [];
             ((input && input.cards) || []).slice(0, 8).forEach(function (entry) {
               var front = String((entry && entry.front) || '').trim(), back = String((entry && entry.back) || '').trim();
               if (!front || !back) return;
@@ -297,13 +298,14 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
                 id: 'card-' + (max + 1), front: front.slice(0, 300), back: back.slice(0, 500), box: 1,
                 lastReviewedAt: null, createdAt: new Date().toISOString(), stats: { gotIt: 0, missed: 0 },
               });
-              added += 1;
+              added.push('card-' + (max + 1));
             });
-            if (!added) throw new Error("add_cards needs a non-empty 'cards' array of {front, back} objects.");
+            if (!added.length) throw new Error("add_cards needs a non-empty 'cards' array of {front, back} objects.");
             reschedule();
+            demoDeck.lastAddition = { cardIds: added, total: demoDeck.cards.length, summary: 'Added ' + cards(added.length) + '. ' + demoDeck.cards.length + ' in the deck, ' + demoDeck.dueCardIds.length + ' due now.' };
             return {
               total: demoDeck.cards.length, due: demoDeck.dueCardIds.length, status: 'idle',
-              summary: 'Added ' + cards(added) + '. ' + demoDeck.cards.length + ' in the deck, ' + demoDeck.dueCardIds.length + ' due now.',
+              summary: demoDeck.lastAddition.summary,
             };
           }
           // A sample page of notes, so Make cards works in one click.
@@ -473,7 +475,7 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
             hint.textContent = '';
             stage.innerHTML =
               deck.dueCardIds.length > 0
-                ? '<div class="start"><button type="button" class="app-primary" id="start">Start review</button></div>'
+                ? '<div class="start"><button type="button" class="app-primary" id="start">Practice cards</button></div>'
                 : '<div class="done">All caught up. Nothing is due, and your study partner can always add more.</div>';
             var startBtn = document.getElementById('start');
             if (startBtn) startBtn.addEventListener('click', startSession);
@@ -541,8 +543,13 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
           }
         }
 
-        function startSession() {
-          queue = deck.dueCardIds.slice();
+        function addedCardsDue() {
+          var ids = deck && deck.lastAddition && deck.lastAddition.cardIds;
+          return Array.isArray(ids) ? ids.filter(function (id) { return deck.dueCardIds.indexOf(id) >= 0; }) : [];
+        }
+
+        function startSession(cards) {
+          queue = Array.isArray(cards) ? cards.slice() : deck.dueCardIds.slice();
           idx = 0;
           flipped = false;
           results = [];
@@ -590,22 +597,41 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
         }
 
         window.addEventListener('gezel-app-data-changed', function(){ loadDeck(); });
+        var waitingAt = null;
         function loadDeck() {
+          var revision = ++appLoadRevision;
           return gezel.data
             .read('deck.json')
             .then(function (next) {
+              if (appDisposed || revision !== appLoadRevision) return;
               deck = next;
+              var receipt = deck && deck.lastAddition;
+              if (receipt && (waitingAt === null || receipt.total > waitingAt)) {
+                waitingAt = null;
+                forgeStatus.textContent = receipt.summary;
+              }
+              forgePractice.hidden = waitingAt !== null || !receipt || !addedCardsDue().length;
+
               // The tiles and the library follow every change; the review stage
               // re-renders only outside an active session, where the snapshot queue drives it.
               renderTiles();
               renderLibrary();
               if (queue === null || idx >= queue.length) render();
             })
-            .catch(reportAppError);
+            .catch(function (error) { if (!appDisposed && revision === appLoadRevision) reportAppError(error); });
         }
 
         var forgeButton = document.getElementById('forge-go');
         var forgeStatus = document.getElementById('forge-status');
+        var forgePractice = document.getElementById('forge-practice');
+        forgePractice.onclick = function () {
+          if (window.appTabs) window.appTabs.select('home');
+          startSession(addedCardsDue());
+          var stage = document.getElementById('stage');
+          stage.scrollIntoView({ block: 'nearest' });
+          var first = stage.querySelector('button');
+          if (first) first.focus();
+        };
         forgeButton.onclick = function () {
           var notes = document.getElementById('forge-notes').value.trim();
           if (notes.length < 20) {
@@ -613,15 +639,19 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
             return;
           }
           forgeButton.disabled = true;
-          forgeStatus.textContent = '';
+          waitingAt = deck && deck.cards ? deck.cards.length : 0;
+          forgePractice.hidden = true;
+          forgeStatus.textContent = 'Submitting notes…';
           gezel.tools
             .invoke('forge_from_notes', { notes: notes })
             .then(function () {
               document.getElementById('forge-notes').value = '';
-              forgeStatus.textContent = 'Your study partner is writing cards from your notes. They appear in the deck when ready.';
+              if (waitingAt !== null) forgeStatus.textContent = 'Notes received. Waiting for cards.';
               return loadDeck();
             })
             .catch(function (err) {
+              if (waitingAt === null) return;
+              waitingAt = null;
               forgeStatus.textContent =
                 err && err.code === 'unavailable'
                   ? 'Making cards happens in the app’s Output pane.'

@@ -19,11 +19,14 @@ Gezel downloads this model the first time it is needed, checks the file against 
 
 ## Measured results
 
-Not measured yet. No [scorecard](https://gezel.com/docs/model-scorecard/) round has run this model or another build of it, which is not a verdict either way. [How we test models](https://gezel.com/docs/how-we-test-models/) explains what a round measures, and you can run the same tests on your own machine:
+Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this model or another build of it, newest first. Each round is one machine, one day, one version of Gezel and one version of the tests, so **rounds are not comparable with each other**: a change to any of those can move a score without the model changing. Where a task ran fewer than three times, the result is a count rather than a percentage. [How we test models](https://gezel.com/docs/how-we-test-models/) explains what each set contains.
 
-```sh
-gezel bench --model minicpm5-2b-q4
-```
+| Round | Build | Task set | Passed | Output speed | Prefill speed |
+| --- | --- | --- | --- | --- | --- |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | minicpm5-2b-q4 · llama.cpp | General capability | 11/33 (33%) | 148.5 tok/s | 6761.8 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | minicpm5-2b-q4 · llama.cpp | Office and knowledge work | 22/39 (56%) | 147.5 tok/s | 6212.3 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | minicpm5-2b-q4 · llama.cpp | Engineering work | 14/30 (47%) | 143.1 tok/s | 5823.1 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | minicpm5-2b-q4 · llama.cpp | Complex workflows | 7/27 (26%) | 138.8 tok/s | 5189.1 tok/s |
 
 ## Docbench
 

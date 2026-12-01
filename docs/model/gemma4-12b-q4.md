@@ -23,6 +23,14 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | gemma4-12b-q4 · llama.cpp | General capability | 32/33 (97%) | 79.2 tok/s | 1723.0 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | gemma4-12b-q4 · llama.cpp | Office and knowledge work | 33/39 (85%) | 76.9 tok/s | 1680.6 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | gemma4-12b-q4 · llama.cpp | Engineering work | 26/30 (87%) | 76.8 tok/s | 1648.5 tok/s |
+| [2026-11-13 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-13-spark-speculative-decoding/) | gemma4-12b-q4 · llama.cpp | Complex workflows | 15/27 (56%) | 72.1 tok/s | 1589.0 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-12b-q4 · llama.cpp | General capability | 29/33 (88%) | 26.3 tok/s | 1044.2 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-12b-q4 · llama.cpp | Office and knowledge work | 34/39 (87%) | 26.0 tok/s | 1003.4 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-12b-q4 · llama.cpp | Engineering work | 23/30 (77%) | 25.0 tok/s | 978.4 tok/s |
+| [2026-11-11 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-11-windows-small-outcome-bare/) | gemma4-12b-q4 · llama.cpp | Complex workflows | 12/25 (48%) | 25.0 tok/s | 964.3 tok/s |
 | [2026-11-03 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-11-03-m5max-fixed-paired/) (partial) | gemma4-12b-q4 · MLX | General capability | 9/11 (some tasks run once — count not rate) | 63.0 tok/s | 1341.5 tok/s (observed) |
 | [2026-11-03 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-11-03-m5max-fixed-paired/) (partial) | gemma4-12b-q4 · llama.cpp | General capability | 11/11 (some tasks run once — count not rate) | 81.7 tok/s | 1101.5 tok/s |
 | [2026-11-03 · Mac · Apple M5 Max](https://gezel.com/docs/model-scorecard/2026-11-03-m5max-fixed-paired/) (partial) | gemma4-12b-q4 · MLX | Office and knowledge work | 7/7 (some tasks run once — count not rate) | 57.0 tok/s | 1222.0 tok/s (observed) |

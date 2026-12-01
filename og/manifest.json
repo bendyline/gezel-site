@@ -1231,6 +1231,9 @@
     "whats-new-index": {
       "specHash": "8817c23860efa8f639a0979edd2baa07480812ecb1f1d97c7ed4aa113a36ab0d"
     },
+    "whats-new/1.26335": {
+      "specHash": "f0b7469beca07870813abbef4391f6ea9af6ee08c33740ecd41b4c459355eaba"
+    },
     "whats-new/1.26326": {
       "specHash": "891c60b3102b846f12ba4191bb9f040f83f53a7bcd4e87254869812a63561e36"
     },
@@ -1387,6 +1390,12 @@
     "model/granite4.2-8b-q4": {
       "specHash": "3a89d354d8785b327bebdf64418df8a453e249694b90ddcc77b502d3025e943d"
     },
+    "model/inkling2-mini-26b-nvfp4": {
+      "specHash": "86e7d9ac3096e8314c42ff52ed443598d8b2340746246c229fdfca475920d246"
+    },
+    "model/kolibri-1.1-75b-iq2": {
+      "specHash": "c009853d74c2d8e27b4127cab915d7a93005939aa79b87eca3c58b348e363728"
+    },
     "model/laguna-s-2.1-118b-q4": {
       "specHash": "b40f7bffc78a50658f07e38597aeaeb999f8b4d2e1215ae9b2993cd9ec7f5a77"
     },
@@ -1503,6 +1512,9 @@
     },
     "model/talkie-1930-13b-q4": {
       "specHash": "840a65e325c9a912d305bf3c434b540311f4845d4ed72c5dac735bf641dfdc89"
+    },
+    "model/ternary-bonsai-2.5-27b-q2": {
+      "specHash": "0ad273a797c7d8790a8989121c227949320ef74b870e05f82ffb6d317585f353"
     },
     "model/ternary-bonsai-27b-q2": {
       "specHash": "2a485c1d375cff4c388a8b8e460e0523d3c40bb376019fa04d0e18061b22aade"
@@ -1665,6 +1677,18 @@
     },
     "role-template/schrijfmaat": {
       "specHash": "2261127a9738654f1bbf17f41f01337fda6ea62c98e704c984cc5671d01e47c0"
+    },
+    "model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63": {
+      "specHash": "2955a6589fdc68613736b075bd5a46963c3cff31a172b624224a6b06f7ccc242"
+    },
+    "model-scorecard/2026-11-27-spark-inkling-qwen": {
+      "specHash": "28b62770ca8f6d3dcde553f90ef8ea6d9f72635c573849b9e644e239611ea7a1"
+    },
+    "model-scorecard/2026-11-13-spark-speculative-decoding": {
+      "specHash": "4d47697bac99d9a508fcce07894b92b944a7d7825a5e2c3b0434ce75dc9de2c2"
+    },
+    "model-scorecard/2026-11-11-windows-small-outcome-bare": {
+      "specHash": "abd8435e066f18936fe69ee34ff279576de1b02d893cd96da3f2c06bb6d9a5cb"
     },
     "model-scorecard/2026-11-09-windows-saluki-native-0-1-57-round3": {
       "specHash": "e7a1781ace4124e24a2b450948b66d2e67e6f83535edcd9e4c29df5ceddf5f9c"

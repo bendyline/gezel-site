@@ -19,10 +19,13 @@ Gezel downloads this model the first time it is needed, checks the file against 
 
 ## Measured results
 
-Not measured yet. No [scorecard](https://gezel.com/docs/model-scorecard/) round has run this model or another build of it, which is not a verdict either way. [How we test models](https://gezel.com/docs/how-we-test-models/) explains what a round measures, and you can run the same tests on your own machine:
+Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this model or another build of it, newest first. Each round is one machine, one day, one version of Gezel and one version of the tests, so **rounds are not comparable with each other**: a change to any of those can move a score without the model changing. Where a task ran fewer than three times, the result is a count rather than a percentage. [How we test models](https://gezel.com/docs/how-we-test-models/) explains what each set contains.
 
-```sh
-gezel bench --model spark-x2.6-4b-q4
-```
+| Round | Build | Task set | Passed | Output speed | Prefill speed |
+| --- | --- | --- | --- | --- | --- |
+| [2026-11-27 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63/) | spark-x2.6-4b-q4 · llama.cpp | General capability | 24/33 (73%) | 90.0 tok/s | 4443.0 tok/s |
+| [2026-11-27 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63/) | spark-x2.6-4b-q4 · llama.cpp | Office and knowledge work | 32/39 (82%) | 86.4 tok/s | 4480.4 tok/s |
+| [2026-11-27 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63/) | spark-x2.6-4b-q4 · llama.cpp | Engineering work | 24/30 (80%) | 86.4 tok/s | 4105.9 tok/s |
+| [2026-11-27 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63/) | spark-x2.6-4b-q4 · llama.cpp | Complex workflows | 17/27 (63%) | 79.7 tok/s | 3442.4 tok/s |
 
 [The model’s own page](https://huggingface.co/XHToken/Spark-X2.6-4B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

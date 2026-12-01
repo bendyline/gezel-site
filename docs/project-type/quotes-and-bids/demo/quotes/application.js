@@ -144,8 +144,8 @@ var config={
     {
       "tool": "send_quote",
       "pageTool": "page_send_quote",
-      "title": "Send a quote",
-      "submitLabel": "Mark sent",
+      "title": "Record a sent quote",
+      "submitLabel": "Mark as sent",
       "fields": [
         {
           "name": "id",
