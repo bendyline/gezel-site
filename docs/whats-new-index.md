@@ -4,7 +4,7 @@ Gezel changes often. This section is the running record of those changes, one ar
 
 ## Recent releases
 
-- **[1.26335 — 1 December 2026](https://gezel.com/docs/whats-new/1.26335/)** — Google data kept on this computer until you allow cloud AI, tasks that stay on your Default model, Recent work on Home, documents in the phone app, and three new models.
+- **[1.26335 — 1 December 2026](https://gezel.com/docs/whats-new/1.26335/)** — Google data kept on this computer until you allow cloud AI, tasks that stay on your Default model, Recent work on Home, and two new models.
 - **[1.26326 — 22 November 2026](https://gezel.com/docs/whats-new/1.26326/)** — Projects that follow web pages, links Gezel saves and reads, pages that use 3D and chart libraries offline, calendars without a developer app, and tighter agent shells.
 - **[1.26320 — 16 November 2026](https://gezel.com/docs/whats-new/1.26320/)** — Faster prompts and loading for local models on PCs with a graphics card, Mac updates that restart by themselves, and a document View menu that holds everywhere.
 - **[1.26317 — 13 November 2026](https://gezel.com/docs/whats-new/1.26317/)** — Reports checked once more before they are handed in, views that keep your place, project icons you can draw or upload, and a scorecard for document work.
