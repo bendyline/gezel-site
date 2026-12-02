@@ -10,6 +10,9 @@
   var VIEW_EVENT = "hb-scorecard-view";
   var TABLE_EVENT = "hb-scorecard-table";
   var HINT = 'Type to match text anywhere. Start with > < >= or <= to compare numbers, = or != for an exact value (alone: empty cells), !~ to leave a word out.';
+  var BOARD_MAX = 'hb-board-max';
+  var ICON_MAXIMIZE = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 8V3h5M12 3h5v5M17 12v5h-5M8 17H3v-5"/></svg>';
+  var ICON_RESTORE = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M8 3v5H3M12 3v5h5M17 12h-5v5M3 12h5v5"/></svg>';
 
   var OPERATOR = /^(>=|<=|!=|!~|\^~|\$~|>|<|=|~)\s*([\s\S]*)$/;
 
@@ -394,14 +397,60 @@
     };
   }
 
-  /* A following table's section moves under its scorecard's pickers. */
+  /*
+   * A following table's section moves under its scorecard's pickers, and the
+   * two become one dashboard, with a key that gives it the whole window.
+   */
   function place(host) {
     var section = host.closest ? host.closest('[' + FOLLOW + ']') : null;
     var root = section ? document.querySelector('[' + SCORECARD_ROOT + ']') : null;
     var controls = root ? root.querySelector('[' + SCORECARD_CONTROLS + ']') : null;
     if (!controls) return null;
-    controls.parentNode.insertBefore(section, controls.nextSibling);
+    var board = document.createElement('div');
+    board.className = 'hb-board';
+    controls.parentNode.insertBefore(board, controls);
+    board.appendChild(maximizer(board));
+    board.appendChild(controls);
+    board.appendChild(section);
     return root;
+  }
+
+  function maximizer(board) {
+    var tools = document.createElement('div');
+    tools.className = 'hb-board-tools';
+    var key = document.createElement('button');
+    key.type = 'button';
+    key.className = 'hb-board-toggle';
+    tools.appendChild(key);
+
+    function open() {
+      return board.classList.contains(BOARD_MAX);
+    }
+    function set(on) {
+      board.classList.toggle(BOARD_MAX, on);
+      // The page behind stays where it was and does not scroll under the board.
+      document.documentElement.classList.toggle('hb-board-open', on);
+      var label = on ? 'Restore' : 'Maximize';
+      key.setAttribute('aria-label', label);
+      key.title = on ? label + ' (Esc)' : label;
+      if (on) key.setAttribute('aria-keyshortcuts', 'Escape');
+      else key.removeAttribute('aria-keyshortcuts');
+      key.innerHTML = on ? ICON_RESTORE : ICON_MAXIMIZE;
+    }
+
+    key.addEventListener('click', function () {
+      set(!open());
+    });
+    document.addEventListener('keydown', function (event) {
+      if (event.key !== 'Escape' || !open()) return;
+      // Escape first empties a column filter that has text in it.
+      var target = event.target;
+      if (target && target.tagName === 'INPUT' && target.value) return;
+      set(false);
+      key.focus();
+    });
+    set(false);
+    return tools;
   }
 
   function whenTable(stage, done) {
