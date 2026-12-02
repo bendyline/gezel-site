@@ -78,24 +78,28 @@
    * Side by side, the task sets run down the chart and each holds one bar
    * per model, in that model's color. There are only as many colors as can
    * be told apart (COMPARE_COLORS); a view with more models lists them down
-   * the side instead, one task set at a time.
+   * the side instead, for every task set at once (COMPARE_ALL, where a view
+   * starts) or for one the reader picks.
    *
    * entries: [{ round, values }] for the rows in view, in the file's order,
    * values laid out as ScorecardCompare rows. suites: ScorecardCompare
    * suites. rosters: { round: [every model it measured, in the file's
    * order] }, so a model keeps its color while filters come and go. focus:
-   * the task set to chart when models run down the side. Each chart keeps
-   * the models and task sets it has a number for, and is left out unless
-   * two models remain. Every bar is a cell of the table: nothing is averaged
-   * or derived.
+   * the task set to chart when models run down the side, or COMPARE_ALL.
+   * Each chart keeps the models and task sets it has a number for, and is
+   * left out unless two models remain. Every bar is a cell of the table,
+   * except under COMPARE_ALL, where compareTotal combines a model's cells.
    */
   var COMPARE_COLORS = 6;
+  var COMPARE_ALL = 'all';
+  var COMPARE_ALL_LABEL = 'All task sets';
 
+  /* at: the value's place in a row; across: its caption under COMPARE_ALL. */
   var COMPARE_METRICS = [
-    { key: 'pass', at: 2, title: 'Tasks passed', caption: 'percent of attempts', unit: '%' },
-    { key: 'judge', at: 3, title: 'Quality', caption: 'AI reviewer, out of 10', unit: '' },
-    { key: 'decode', at: 4, title: 'Output speed', caption: 'tokens per second', unit: '' },
-    { key: 'prefill', at: 5, title: 'Prefill speed', caption: 'tokens per second', unit: '' }
+    { key: 'pass', at: 2, title: 'Tasks passed', caption: 'percent of attempts', across: 'percent of attempts in every task set', unit: '%' },
+    { key: 'judge', at: 3, title: 'Quality', caption: 'AI reviewer, out of 10', across: 'AI reviewer, out of 10, over every piece judged', unit: '' },
+    { key: 'decode', at: 4, title: 'Output speed', caption: 'tokens per second', across: 'tokens per second, mean of the task sets', unit: '' },
+    { key: 'prefill', at: 5, title: 'Prefill speed', caption: 'tokens per second', across: 'tokens per second, mean of the task sets', unit: '' }
   ];
 
   function compareCharts(entries, suites, rosters, focus) {
@@ -128,7 +132,8 @@
         }
       }
       var sideBySide = models.length <= COMPARE_COLORS;
-      var chosen = sideBySide ? '' : sets.indexOf(focus) !== -1 ? focus : sets[0];
+      var choices = sets.length > 1 ? [COMPARE_ALL].concat(sets) : sets;
+      var chosen = sideBySide ? '' : choices.indexOf(focus) !== -1 ? focus : choices[0];
       // The model's place in the whole round, while the round has a color
       // for each of them; past that, its place in view.
       var roster = (rosters && rosters[rounds[r]]) || models;
@@ -139,21 +144,33 @@
       });
       var charts = [];
       for (var k = 0; k < COMPARE_METRICS.length; k++) {
+        var metric = COMPARE_METRICS[k];
         var chart = sideBySide
-          ? compareSideBySide(COMPARE_METRICS[k], rows, models, slots, present)
-          : compareDownTheSide(COMPARE_METRICS[k], rows, models, present[sets.indexOf(chosen)]);
+          ? compareSideBySide(metric, rows, models, slots, present)
+          : chosen === COMPARE_ALL
+            ? compareAcross(metric, rows, models, present)
+            : compareDownTheSide(metric, rows, models, present[sets.indexOf(chosen)]);
         if (chart) charts.push(chart);
       }
+      // Results whose pass count stays out of the chart; under COMPARE_ALL,
+      // the models, since one short set keeps a model's whole total out.
       var withheld = 0;
+      var held = [];
       for (var w = 0; w < rows.length; w++) {
-        if (rows[w][6] === 'no' && (!chosen || rows[w][1] === chosen)) withheld++;
+        if (rows[w][6] !== 'no') continue;
+        if (chosen !== COMPARE_ALL) {
+          if (!chosen || rows[w][1] === chosen) withheld++;
+        } else if (held.indexOf(rows[w][0]) === -1) {
+          held.push(rows[w][0]);
+          withheld++;
+        }
       }
       return {
         round: rounds[r],
         rounds: rounds.length,
         models: models.length,
         sideBySide: sideBySide,
-        sets: sets,
+        sets: sideBySide ? sets : choices,
         focus: chosen,
         charts: charts,
         withheld: withheld
@@ -298,12 +315,63 @@
     };
   }
 
+  /*
+   * A model's figure over every task set in view, or '' without one: passes
+   * over attempts summed across the sets, the reviewer's scores weighted by
+   * the pieces each set had judged, and the speeds' mean over the sets. A
+   * model missing a set has no total, so no bar covers less work than its
+   * neighbors; nor does a pass rate with a set run too few times to quote.
+   */
+  function compareTotal(metric, rows, model, sets) {
+    var passes = 0;
+    var attempts = 0;
+    var sum = 0;
+    var weight = 0;
+    for (var s = 0; s < sets.length; s++) {
+      var row = null;
+      for (var i = 0; i < rows.length && !row; i++) {
+        if (rows[i][0] === model && rows[i][1] === sets[s].id) row = rows[i];
+      }
+      if (!row) return '';
+      if (metric.key === 'pass') {
+        var won = numeric(row[7]);
+        var tried = numeric(row[8]);
+        if (row[6] !== 'yes' || won === null || tried === null) return '';
+        passes += won;
+        attempts += tried;
+        continue;
+      }
+      var value = numeric(row[metric.at]);
+      if (value === null) continue;
+      var pieces = metric.key === 'judge' ? numeric(row[9]) : 1;
+      if (pieces === null || pieces <= 0) pieces = 1;
+      sum += value * pieces;
+      weight += pieces;
+    }
+    if (metric.key === 'pass') return attempts > 0 ? (passes * 100 / attempts).toFixed(1) : '';
+    if (weight === 0) return '';
+    return (sum / weight).toFixed(metric.key === 'judge' ? 2 : 1);
+  }
+
   /* One bar per model, for one task set, when there are too many to color. */
   function compareDownTheSide(metric, rows, models, set) {
+    return compareColumn(metric, models, function (model) {
+      return compareValue(rows, model, set.id, metric.at);
+    }, set.id, set.label, metric.caption);
+  }
+
+  /* One bar per model for every task set in view together. */
+  function compareAcross(metric, rows, models, sets) {
+    return compareColumn(metric, models, function (model) {
+      return compareTotal(metric, rows, model, sets);
+    }, COMPARE_ALL, COMPARE_ALL_LABEL, metric.across);
+  }
+
+  function compareColumn(metric, models, valueOf, only, label, caption) {
     var kept = [];
     var values = [];
     for (var m = 0; m < models.length; m++) {
-      var value = compareValue(rows, models[m], set.id, metric.at);
+      var value = valueOf(models[m]);
       if (value === '') continue;
       kept.push(models[m]);
       values.push(compareBar(value));
@@ -316,12 +384,12 @@
     return {
       key: metric.key,
       title: metric.title,
-      caption: metric.caption,
+      caption: caption,
       unit: metric.unit,
-      only: set.id,
+      only: only,
       ratio: ratio,
       series: [0],
-      headers: ['Model', set.label],
+      headers: ['Model', label],
       rows: body
     };
   }
@@ -588,7 +656,8 @@
     var mounted = [];
     var drawn = '';
     var latest = [];
-    // The task set the reader picked while models run down the side.
+    // The task set the reader picked while models run down the side; until
+    // they pick one, all of them together.
     var focus = '';
     // Every model each round measured, in the file's order: a model's color.
     var rosters = {};
@@ -605,11 +674,12 @@
       });
     }
 
-    function suite(id) {
+    function setLabel(id) {
+      if (id === COMPARE_ALL) return COMPARE_ALL_LABEL;
       for (var i = 0; i < compare.suites.length; i++) {
-        if (compare.suites[i].id === id) return compare.suites[i];
+        if (compare.suites[i].id === id) return compare.suites[i].label;
       }
-      return null;
+      return id;
     }
 
     function roundTitle(id) {
@@ -676,8 +746,7 @@
       var select = document.createElement('select');
       select.className = 'hb-scorecard-select';
       for (var i = 0; i < result.sets.length; i++) {
-        var set = suite(result.sets[i]);
-        select.appendChild(new Option(set ? set.label : result.sets[i], result.sets[i]));
+        select.appendChild(new Option(setLabel(result.sets[i]), result.sets[i]));
       }
       select.value = result.focus;
       select.addEventListener('change', function () {
@@ -695,9 +764,9 @@
       fig.className = 'hb-compare-chart';
       var caption = document.createElement('figcaption');
       caption.className = 'hb-compare-title';
-      // One task set draws no legend, so the caption names it.
-      var only = chart.only ? suite(chart.only) : null;
-      caption.textContent = chart.title + (only ? ' \u00b7 ' + only.label : '');
+      // One column of bars draws no legend, so the caption names what it holds.
+      var only = chart.only ? setLabel(chart.only) : '';
+      caption.textContent = chart.title + (only ? ' \u00b7 ' + only : '');
       var unit = document.createElement('span');
       unit.className = 'hb-compare-unit';
       unit.textContent = chart.caption;
@@ -707,9 +776,11 @@
       canvas.setAttribute('role', 'img');
       canvas.setAttribute(
         'aria-label',
-        (only
-          ? chart.title + ' in ' + only.label + ', one bar per model'
-          : chart.title + ' in each task set, one bar per model') +
+        (chart.only === COMPARE_ALL
+          ? chart.title + ' across all task sets, one bar per model'
+          : only
+            ? chart.title + ' in ' + only + ', one bar per model'
+            : chart.title + ' in each task set, one bar per model') +
           '; the table above has every value.'
       );
       canvas.style.aspectRatio = '1 / ' + chart.ratio.toFixed(3);
@@ -773,16 +844,21 @@
             : '') +
           (result.sideBySide
             ? ''
-            : ' Colors can tell ' + COMPARE_COLORS + ' models apart, so these run down the side, one task set at a time; narrow Model class or Model above to see them side by side.')
+            : ' Colors can tell ' + COMPARE_COLORS + ' models apart, so these run down the side' +
+              (result.sets.length > 1 ? ', all task sets together or one at a time' : '') +
+              '; narrow Model class or Model above to see them side by side.')
       );
       head.appendChild(lead);
       if (!result.sideBySide && result.sets.length > 1) head.appendChild(picker(result));
       for (var c = 0; c < result.charts.length; c++) figure(result.charts[c], dark);
-      if (result.withheld > 0) {
+      var held = result.withheld;
+      if (held > 0) {
         line(
           'hb-compare-note',
-          result.withheld + (result.withheld === 1 ? ' result' : ' results') +
-            ' ran fewer than three times, so ' + (result.withheld === 1 ? 'its pass count stays' : 'their pass counts stay') +
+          (result.focus === COMPARE_ALL
+            ? held + (held === 1 ? ' model' : ' models') + ' had jobs run fewer than three times, so '
+            : held + (held === 1 ? ' result' : ' results') + ' ran fewer than three times, so ') +
+            (held === 1 ? 'its pass count stays' : 'their pass counts stay') +
             ' in the table and out of the chart.'
         );
       }
