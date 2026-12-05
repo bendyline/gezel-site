@@ -159,17 +159,38 @@ window.addEventListener('pagehide',function(){appDisposed=true;appLoadRevision++
           { id: 'food-9', status: 'stocked', fields: { name: 'Tortillas' } },
           { id: 'food-10', status: 'stocked', fields: { name: 'Chickpeas' } },
         ] };
-        function demoGap() {
-          return demoPantry.records.filter(function (r) { return r.status !== 'stocked'; });
+        function setDinner(menu, day, meal, ingredientText) {
+          const previous = menu.days[day];
+          menu.days[day] = meal;
+          if (!menu.ingredients) menu.ingredients = {};
+          if (typeof ingredientText === 'string') {
+            menu.ingredients[day] = ingredientText.split(/[,\n]/).map(name => name.trim()).filter(Boolean);
+          } else if (previous !== meal) {
+            delete menu.ingredients[day];
+          }
+        }
+
+        function groceryGap(menu, records) {
+          const key = name => String(name).trim().toLowerCase();
+          const seen = new Set(records.map(item => key(item.fields.name)));
+          const gap = records.filter(item => item.status === 'low' || item.status === 'out');
+          for (const day of Object.keys(menu.days || {})) {
+            for (const name of (menu.ingredients || {})[day] || []) {
+              if (seen.has(key(name))) continue;
+              seen.add(key(name));
+              gap.push({ status: 'needed', fields: { name } });
+            }
+          }
+          return gap;
         }
 
         window.gezel || window.makeDemoGezel({
           page: { entry: 'dashboard/index.html', typeName: 'Meal Planner', params: { household: 'the household' } },
           tools: {
-"page_set_menu": function(input) { demoMenu.days[input.day]=input.meal; return {saved:true}; },
+"page_set_menu": function(input) { setDinner(demoMenu, input.day, input.meal, input.ingredients); return {saved:true}; },
 "page_pantry_add": function(input) { var level=input.level||'stocked',wanted=String(input.name).trim().toLowerCase(),r=demoPantry.records.find(function(r){return r.fields.name.toLowerCase()===wanted;}); if(r)r.status=level; else demoPantry.records.push({id:'food-'+(demoPantry.records.length+1),status:level,fields:{name:String(input.name).trim()}}); return {saved:true}; },
 "page_pantry_level": function(input) { var r=demoPantry.records.find(function(r){return r.id===input.id;});if(!r)throw new Error('Choose an item.');r.status=input.level; return {saved:true}; },
-"grocery_list": function() { var gap=demoGap(); return {groceries:gap.length,summary:gap.map(function(r){return r.fields.name+' ('+r.status+')';}).join('\n')||'The grocery list is empty.'}; }
+"grocery_list": function() { var gap=groceryGap(demoMenu, demoPantry.records); return {groceries:gap.length,checklist:gap.map(function(r){return "- [ ] "+r.fields.name;}).join("\n"),summary:gap.map(function(r){return r.fields.name+' ('+r.status+')';}).join('\n')||'The grocery list is empty.'}; }
 },
 data: {
             'menu.json': function () { return demoMenu; },
@@ -223,16 +244,22 @@ data: {
             var row = node('div', undefined, 'day' + (d === now ? ' today' : i < nowIndex ? ' past' : ''));
             row.append(node('span', title(d), 'name'),
               days[d] ? node('span', String(days[d]), 'meal') : node('span', 'not planned', 'meal unplanned'),
-              rowKey(days[d] ? 'Change' : 'Plan', 'set_menu', (days[d] ? 'Change ' : 'Plan ') + title(d) + '’s dinner', { day: d, meal: days[d] || '' }));
+              rowKey(days[d] ? 'Change' : 'Plan', 'set_menu', (days[d] ? 'Change ' : 'Plan ') + title(d) + '’s dinner', { day: d, meal: days[d] || '', ingredients: ((menu.ingredients || {})[d] || []).join(', ') }));
             return row;
           }));
 
           var records = (pantry && pantry.records) || [];
-          var gap = records.filter(function (r) { return r.status === 'low' || r.status === 'out'; })
+          var gap = groceryGap(menu, records)
             .sort(function (a, b) { return (a.status === 'out' ? 0 : 1) - (b.status === 'out' ? 0 : 1); });
           var groceries = document.getElementById('groceries');
           groceries.replaceChildren.apply(groceries, gap.length
-            ? gap.map(function (r) { return itemRow(r, 'Got it', { id: r.id, level: 'stocked' }); })
+            ? gap.map(function (r) {
+                if (r.id) return itemRow(r, 'Got it', { id: r.id, level: 'stocked' });
+                var name = r.fields.name, row = node('li');
+                row.append(node('span', name, 'item'), node('span', 'For dinner', 'lvl'),
+                  rowKey('Got it', 'pantry_add', 'Mark ' + name + ' stocked', { name: name, level: 'stocked' }));
+                return row;
+              })
             : [node('li', 'Nothing needed — the pantry is holding.', 'empty')]);
           var all = document.getElementById('pantry');
           all.replaceChildren.apply(all, records.length

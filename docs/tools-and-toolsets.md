@@ -107,6 +107,12 @@ Read the offline copies of web pages a project follows, and ask for a page the c
 
 Tools: `list_web_pages`, `read_web_page`, `request_web_page`
 
+### Signed-in Sites
+
+Look around and click on a site the person signed in to and switched on for acting, as them. Anything that would send or change something on the site waits for the person to allow it.
+
+Tools: `open_live_page`, `read_live_page`, `click_live_page`, `type_live_page`, `choose_live_page`, `close_live_page`
+
 ### Data Tables
 
 Read a project's mirrored data tables with SQL. `list_tables` shows what is there, `describe_table` explains a table's columns and units, and `query_table` runs one read-only query and returns the answer — never the underlying rows, which is what lets a table be far larger than the context window.

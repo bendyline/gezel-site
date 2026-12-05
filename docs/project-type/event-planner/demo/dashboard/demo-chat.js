@@ -151,7 +151,7 @@ window.demoChat = (function () {
       }
       var gap = ESSENTIALS.find(function (e) { return !s.byCat[e.name]; });
       if (gap) needs.push('Nothing is committed for ' + gap.name + ' yet, and ' + gap.why + '.');
-      else needs.push('The essentials are booked, so start the day-of runbook: who arrives when, and who holds the phone numbers.');
+      else needs.push('The essentials are booked, so make a day-of plan with arrivals, helpers and open questions.');
       var lead = s.days === null ? 'No date is set yet, so ' : s.days > 0 ? plural(s.days, 'day', 'days') + ' out, ' : s.days === 0 ? 'It’s today, so ' : 'The day has passed. ';
       var top = needs.slice(0, 3);
       return lead + 'this week needs ' + ['one thing', 'two things', 'three things'][top.length - 1] + ':\n\n' + top.map(function (n) { return '- ' + n; }).join('\n');

@@ -60,7 +60,7 @@
 </ul>
 </li>
 </ul>
-<p class="hb-more"><a href="../../craftbooks-index/">All 300 plans</a></p>
+<p class="hb-more"><a href="../../craftbooks-index/">All 301 plans</a></p>
 </section>
 <section>
 <h2><a href="../../project-types-index/">Project Types</a></h2>
@@ -89,8 +89,9 @@
 <p class="hb-open"><span class="open-in-gezel" data-gezel-open hidden><a class="hb-open-button" href="gezel://craftbook/transcribe-audio">Run this in Gezel</a><span class="hb-open-note" hidden>Nothing opened? Opening from this site needs the latest Gezel. <a href="/#download">Get Gezel</a></span></span></p>
 <p>Convert an audio or video recording into an accurate, readable transcript using speech-to-text, with speaker labels and timestamps. Scopes the output format, speaker-labeling, and timestamp granularity FIRST so the transcript is usable downstream (search, subtitles, minutes), then transcribes the full recording end-to-end, then verifies coverage against the recording's duration and checks for dropped segments. The scope-first ordering matters because deciding timestamp cadence and speaker handling up front is what separates a clean, searchable transcript from a wall of unattributed text.</p>
 <h2 id="how-it-runs">How it runs</h2>
-<div class="hb-table-scroll"><table><thead><tr><th>#</th><th>Step</th><th>Who runs it</th><th>What happens</th></tr></thead><tbody><tr><td>1</td><td>Scope the transcript</td><td>Planner</td><td>format, speaker labels, timestamp cadence, glossary</td></tr><tr><td>2</td><td>Transcribe the recording</td><td>Developer</td><td>run STT over the full file, label speakers, timestamp</td></tr><tr><td>3</td><td>Evaluate</td><td>Reviewer</td><td>Grade the deliverable against every acceptance criterion. All pass → finish; any fail → loop back and fix the gap.</td></tr><tr><td>4</td><td>Finish</td><td>Developer</td><td>All acceptance criteria met. Stamp a short summary and report DONE.</td></tr></tbody></table></div>
+<div class="hb-table-scroll"><table><thead><tr><th>#</th><th>Step</th><th>Who runs it</th><th>What happens</th></tr></thead><tbody><tr><td>1</td><td>Scope the transcript</td><td>Planner</td><td>format, speaker labels, timestamp cadence, glossary</td></tr><tr><td>2</td><td>Capture the recorded words</td><td>Developer</td><td>save the speech recognition result for the transcriber and reviewer</td></tr><tr><td>3</td><td>Transcribe the recording</td><td>Developer</td><td>run STT over the full file, label speakers, timestamp</td></tr><tr><td>4</td><td>Evaluate</td><td>Reviewer</td><td>Grade the deliverable against every acceptance criterion. All pass → finish; any fail → loop back and fix the gap.</td></tr><tr><td>5</td><td>Finish</td><td>Developer</td><td>All acceptance criteria met. Stamp a short summary and report DONE.</td></tr></tbody></table></div>
 <p>Say something like "transcribe this audio" or "transcribe a video" or "speech to text" or "get a transcript" or "convert recording to text" in chat to start it.</p>
+<p>Needs toolsets: <code>builtin.audio</code>.</p>
 </article>
 <p class="hb-watch"><a href="watch.html">Watch this article as a slideshow</a> · <a href="../transcribe-audio.md">Read it as markdown, for AI agents</a></p>
 </main>

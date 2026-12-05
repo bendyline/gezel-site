@@ -697,6 +697,9 @@
     "craftbook/plan": {
       "specHash": "15c29d5c9fb071903e9c919464e7a157f7686994df8c8f51422b661f3aa69ac6"
     },
+    "craftbook/celebration-day-plan": {
+      "specHash": "8d01b667b13fb64ca16932b442785070cdccdba5618bcf1ced1a6dfe110e55e2"
+    },
     "craftbook/episode-plan": {
       "specHash": "050e469ef9a857f60f0bb4c781f65ffcb5c4c59ec224c041d45d9c9686e3b0ed"
     },
@@ -1231,6 +1234,9 @@
     "whats-new-index": {
       "specHash": "8817c23860efa8f639a0979edd2baa07480812ecb1f1d97c7ed4aa113a36ab0d"
     },
+    "whats-new/1.26339": {
+      "specHash": "3b1545c41000a877ed0268daee5aa8cc39139eddf94d9752c5a84e97deff2f5f"
+    },
     "whats-new/1.26335": {
       "specHash": "f0b7469beca07870813abbef4391f6ea9af6ee08c33740ecd41b4c459355eaba"
     },
@@ -1420,6 +1426,9 @@
     "model/minicpm-v4.7-35b-a3b-q4": {
       "specHash": "23dab77da6b053d4c715eafa2c483bc681ccbc73c0968185f2d0bdeb70a24ec2"
     },
+    "model/minicpm5-15b-a2.5b-q4": {
+      "specHash": "e1ed2e61f5873f17a1bd649fbeb37ae23cc443481a0330285fa4baf8fea3f7b0"
+    },
     "model/minicpm5-1b-q4": {
       "specHash": "91108c21e376ae366523aad7002a3bdd827251952adcd04fd2ea87881ac4fc50"
     },
@@ -1506,6 +1515,9 @@
     },
     "model/qwen3.8-flash-next-iq3": {
       "specHash": "feaec80f64e127c118571dd522a643a594211677857b71ea81ee6f192a180410"
+    },
+    "model/qwen4-35b-a3b-q4": {
+      "specHash": "74aba9bd9aaea4979305e38831f1710d6e3156a9509249dfb25ee592f6ec1e2d"
     },
     "model/spark-x2.6-4b-q4": {
       "specHash": "961f7da430eed16ba7382c4f92bf350b178d4b60c484deab195b55bee4694c6d"

@@ -81,6 +81,10 @@ var config={
           "name": "meal",
           "label": "Meal",
           "required": true
+        },
+        {
+          "name": "ingredients",
+          "label": "Ingredients (separate with commas)"
         }
       ],
       "pageTool": "page_set_menu"

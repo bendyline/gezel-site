@@ -1,70 +1,70 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-02T19:51:42.988Z",
+  "generatedAt": "2026-12-05T21:30:11.274Z",
   "repo": "bendyline/gezel",
   "releasesUrl": "https://github.com/bendyline/gezel/releases",
-  "tag": "v1.26335.115",
-  "version": "1.26335.115",
-  "published": "2026-12-01T19:57:13Z",
-  "notesUrl": "https://github.com/bendyline/gezel/releases/tag/v1.26335.115",
-  "notesPath": "docs/whats-new/1.26335/",
-  "checksumsUrl": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/SHA256SUMS",
+  "tag": "v1.26339.116",
+  "version": "1.26339.116",
+  "published": "2026-12-05T21:26:54Z",
+  "notesUrl": "https://github.com/bendyline/gezel/releases/tag/v1.26339.116",
+  "notesPath": "docs/whats-new/1.26339/",
+  "checksumsUrl": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/SHA256SUMS",
   "builds": [
     {
-      "name": "Gezel-1.26335.115-linux-arm64.deb",
+      "name": "Gezel-1.26339.116-linux-arm64.deb",
       "platform": "linux",
       "arch": "arm64",
       "format": "deb",
-      "size": 1205413760,
-      "url": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/Gezel-1.26335.115-linux-arm64.deb"
+      "size": 1197327416,
+      "url": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/Gezel-1.26339.116-linux-arm64.deb"
     },
     {
-      "name": "Gezel-1.26335.115-linux-aarch64.rpm",
+      "name": "Gezel-1.26339.116-linux-aarch64.rpm",
       "platform": "linux",
       "arch": "arm64",
       "format": "rpm",
-      "size": 1066113497,
-      "url": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/Gezel-1.26335.115-linux-aarch64.rpm"
+      "size": 1060918605,
+      "url": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/Gezel-1.26339.116-linux-aarch64.rpm"
     },
     {
-      "name": "Gezel-1.26335.115-linux-amd64.deb",
+      "name": "Gezel-1.26339.116-linux-amd64.deb",
       "platform": "linux",
       "arch": "x64",
       "format": "deb",
-      "size": 1848218430,
-      "url": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/Gezel-1.26335.115-linux-amd64.deb"
+      "size": 1854200204,
+      "url": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/Gezel-1.26339.116-linux-amd64.deb"
     },
     {
-      "name": "Gezel-1.26335.115-linux-x86_64.rpm",
+      "name": "Gezel-1.26339.116-linux-x86_64.rpm",
       "platform": "linux",
       "arch": "x64",
       "format": "rpm",
-      "size": 1547597113,
-      "url": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/Gezel-1.26335.115-linux-x86_64.rpm"
+      "size": 1550971061,
+      "url": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/Gezel-1.26339.116-linux-x86_64.rpm"
     },
     {
-      "name": "Gezel-1.26335.115-mac-arm64.pkg",
+      "name": "Gezel-1.26339.116-mac-arm64.pkg",
       "platform": "mac",
       "arch": "arm64",
       "format": "pkg",
-      "size": 605592262,
-      "url": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/Gezel-1.26335.115-mac-arm64.pkg"
+      "size": 582545640,
+      "url": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/Gezel-1.26339.116-mac-arm64.pkg"
     },
     {
-      "name": "Gezel-1.26335.115-windows-arm64.exe",
+      "name": "Gezel-1.26339.116-windows-arm64.exe",
       "platform": "windows",
       "arch": "arm64",
       "format": "exe",
-      "size": 792704648,
-      "url": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/Gezel-1.26335.115-windows-arm64.exe"
+      "size": 783114944,
+      "url": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/Gezel-1.26339.116-windows-arm64.exe"
     },
     {
-      "name": "Gezel-1.26335.115-windows-x64.exe",
+      "name": "Gezel-1.26339.116-windows-x64.exe",
       "platform": "windows",
       "arch": "x64",
       "format": "exe",
-      "size": 1444052928,
-      "url": "https://github.com/bendyline/gezel/releases/download/v1.26335.115/Gezel-1.26335.115-windows-x64.exe"
+      "size": 1448835512,
+      "url": "https://github.com/bendyline/gezel/releases/download/v1.26339.116/Gezel-1.26339.116-windows-x64.exe"
     }
   ]
 }

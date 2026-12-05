@@ -4,6 +4,7 @@ Gezel changes often. This section is the running record of those changes, one ar
 
 ## Recent releases
 
+- **[1.26339 — 5 December 2026](https://gezel.com/docs/whats-new/1.26339/)** — Long threads that keep every message, gezels that remember more of what you tell them, a faster Mac engine that needs macOS 15, the Overview inside Views, and Qwen4.
 - **[1.26335 — 1 December 2026](https://gezel.com/docs/whats-new/1.26335/)** — Google data kept on this computer until you allow cloud AI, tasks that stay on your Default model, Recent work on Home, and two new models.
 - **[1.26326 — 22 November 2026](https://gezel.com/docs/whats-new/1.26326/)** — Projects that follow web pages, links Gezel saves and reads, pages that use 3D and chart libraries offline, calendars without a developer app, and tighter agent shells.
 - **[1.26320 — 16 November 2026](https://gezel.com/docs/whats-new/1.26320/)** — Faster prompts and loading for local models on PCs with a graphics card, Mac updates that restart by themselves, and a document View menu that holds everywhere.
@@ -15,7 +16,6 @@ Gezel changes often. This section is the running record of those changes, one ar
 - **[1.26287 — 14 October 2026](https://gezel.com/docs/whats-new/1.26287/)** — Hand your crew a folder to look after overnight, a much simpler first start, a chat about the open document inside Office, and photos found by what is in them.
 - **[1.26279 — 6 October 2026](https://gezel.com/docs/whats-new/1.26279/)** — One Activity panel for everything going on, gezels that cite their sources, Mac chats that go ahead of background work, and catalog searches that find the right page.
 - **[1.26275 — 2 October 2026](https://gezel.com/docs/whats-new/1.26275/)** — Quicker follow-ups from local models, reviews that really send work back, diagrams in Word, and read-only projects that stay read-only.
-- **[1.26274 — 1 October 2026](https://gezel.com/docs/whats-new/1.26274/)** — Craftbook tasks that stall far less, finished work handed back as a file you can open, whole replies read aloud, and fewer off-topic passages in chat.
 
 ## Updating
 

@@ -12,3 +12,5 @@ Turn a folder of text files (articles, chapters, notes, markdown) into a set of 
 | 4 | Finish | Developer | All acceptance criteria met. Stamp a short summary and report DONE. |
 
 Say something like "convert text to audio" or "text to speech a folder" or "narrate my articles" or "make audio from text files" or "tts batch" in chat to start it.
+
+Needs toolsets: `builtin.audio`.

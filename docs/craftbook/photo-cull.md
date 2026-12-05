@@ -13,3 +13,5 @@ Rank and cull a set of photos by objective quality — sharpness/focus, exposure
 | 5 | Finish | Developer | All acceptance criteria met. Stamp a short summary and report DONE. |
 
 Say something like "cull my photos" or "rank photos by quality" or "pick the best shots" or "curate a photo set" or "find the keepers" in chat to start it.
+
+Needs toolsets: `builtin.images`.

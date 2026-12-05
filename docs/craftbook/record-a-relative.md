@@ -8,8 +8,9 @@ Bank an elder's interview while the telling is fresh: file the transcript, pull 
 | --- | --- | --- | --- |
 | 1 | Scope the extraction | Developer | target branch, extraction rules, fact-sourcing checklist |
 | 2 | File the transcript | Developer | speaker-labeled transcript with a header, under interviews/ |
-| 3 | Extract the facts | Developer | facts with quotes into the tree, conflicts surfaced, follow-ups |
-| 4 | Evaluate | Reviewer | Grade the deliverable against every acceptance criterion. All pass → finish; any fail → loop back and fix the gap. |
-| 5 | Finish | Developer | All acceptance criteria met. Stamp a short summary and report DONE. |
+| 3 | File interview evidence | Developer | attach sourced recollections and unresolved claims to the register |
+| 4 | Write the family follow-up | Developer | explain discrepancies and identify who or what could resolve them |
+| 5 | Evaluate | Reviewer | Grade the deliverable against every acceptance criterion. All pass → finish; any fail → loop back and fix the gap. |
+| 6 | Finish | Developer | All acceptance criteria met. Stamp a short summary and report DONE. |
 
 Say something like "file the interview with oma" or "we interviewed grandma" or "pull the family facts from the transcript" or "record a relative" or "bank the elder interview" in chat to start it.

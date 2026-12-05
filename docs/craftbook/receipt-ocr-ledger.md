@@ -13,3 +13,5 @@ Turn a folder of receipt photos/PDFs into a clean expense ledger: OCR each recei
 | 5 | Finish | Developer | All acceptance criteria met. Stamp a short summary and report DONE. |
 
 Say something like "scan my receipts" or "receipts to a spreadsheet" or "extract receipt totals" or "expense report from receipts" or "OCR receipts into a ledger" in chat to start it.
+
+Needs toolsets: `builtin.images`.

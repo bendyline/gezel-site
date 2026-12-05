@@ -2,7 +2,7 @@
 
 These are all the AI models in Gezel’s catalog. Each one runs on your own computer through an engine Gezel installs for you, and Gezel recommends the ones that fit your hardware when you set it up. The [model scorecard](https://gezel.com/docs/model-scorecard/) shows how the models we test actually do on real jobs, and [Local models and tiers](https://gezel.com/docs/local-models-and-tiers/) explains how to choose.
 
-## Chat models (75)
+## Chat models (77)
 
 The models Gezel thinks and writes with, recommended first. **Measured** is the share of tasks the model (or another build of it) passed in its most recent full [scorecard](https://gezel.com/docs/model-scorecard/) round, preferring the general set, with the machine that round ran on. Follow it to every round on the model’s page. Rounds are not comparable with each other, and a number from a workstation is not a promise about a laptop. **Docbench** is the build’s score from 0 to 100 on DocBlocks’ document work (review, writing, diagrams, slides, study aids) in its newest [docbench](https://gezel.com/docs/docbench/) round.
 
@@ -49,6 +49,7 @@ The models Gezel thinks and writes with, recommended first. **Measured** is the 
 | [LFM3 (1.7B, Q4)](https://gezel.com/docs/model/lfm3-1.7b-q4/) | [36% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/lfm3-1.7b-q4/#measured-results) | [55](https://gezel.com/docs/model/lfm3-1.7b-q4/#docbench) | 1.0 GB | 262K | Yes | Everyday work | llama.cpp | LFM Open 1.0 |
 | [Llama 3.2 (3B, Q4)](https://gezel.com/docs/model/llama3.2-3b-q4/) | Not yet | [54](https://gezel.com/docs/model/llama3.2-3b-q4/#docbench) | 2.0 GB | 128K | Yes | Everyday work | llama.cpp, MLX, Ollama | Llama 3.2 Community |
 | [MiniCPM-V 4.7 (35B-A3B, Q4)](https://gezel.com/docs/model/minicpm-v4.7-35b-a3b-q4/) | Not yet | Not yet | 22.3 GB | 262K | Yes | Everyday work | llama.cpp, MLX | Apache 2.0 |
+| [MiniCPM5 (15B-A2.5B, Q4)](https://gezel.com/docs/model/minicpm5-15b-a2.5b-q4/) | Not yet | Not yet | 9.1 GB | 262K | Yes | Everyday work | llama.cpp, MLX | Apache 2.0 |
 | [MiniCPM5 (1B, Q4)](https://gezel.com/docs/model/minicpm5-1b-q4/) | [0% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/minicpm5-1b-q4/#measured-results) | [37](https://gezel.com/docs/model/minicpm5-1b-q4/#docbench) | 0.7 GB | 131K | Yes | Everyday work | llama.cpp, MLX | Apache-2.0 |
 | [MiniCPM5 (2B, Q4)](https://gezel.com/docs/model/minicpm5-2b-q4/) | [33% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/minicpm5-2b-q4/#measured-results) | [59](https://gezel.com/docs/model/minicpm5-2b-q4/#docbench) | 1.6 GB | 131K | Yes | Everyday work | llama.cpp, MLX | Apache-2.0 |
 | [Mistral 7B Instruct (Q4)](https://gezel.com/docs/model/mistral-7b-q4/) | [12% general (M4 Max)](https://gezel.com/docs/model/mistral-7b-q4/#measured-results) | Not yet | 4.4 GB | 33K | Yes | Everyday work | llama.cpp, MLX, Ollama | Apache 2.0 |
@@ -75,16 +76,17 @@ The models Gezel thinks and writes with, recommended first. **Measured** is the 
 | [Qwen 3.5 (2B, Q4)](https://gezel.com/docs/model/qwen3.5-2b-q4/) | [24% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/qwen3.5-2b-q4/#measured-results) | [56](https://gezel.com/docs/model/qwen3.5-2b-q4/#docbench) | 1.3 GB | 256K | Yes | Everyday work | llama.cpp, MLX, Ollama | Apache 2.0 |
 | [Qwen 3.5 (4B, Q4)](https://gezel.com/docs/model/qwen3.5-4b-q4/) | [55% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/qwen3.5-4b-q4/#measured-results) | [71](https://gezel.com/docs/model/qwen3.5-4b-q4/#docbench) | 2.8 GB | 256K | Yes | Everyday work | llama.cpp, MLX, Ollama | Apache 2.0 |
 | [Qwen 3.5 (9B, Q4)](https://gezel.com/docs/model/qwen3.5-9b-q4/) | [79% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/qwen3.5-9b-q4/#measured-results) | [72](https://gezel.com/docs/model/qwen3.5-9b-q4/#docbench) | 5.9 GB | 262K | Yes | Everyday work | llama.cpp, MLX, Ollama | Apache 2.0 |
-| [Qwen 3.8 Flash Next (180B-A6B, 4-bit)](https://gezel.com/docs/model/qwen3.8-flash-next-iq4/) | [94% general (NVIDIA GB10)](https://gezel.com/docs/model/qwen3.8-flash-next-iq4/#measured-results) | Not yet | 93.7 GB | 262K | Yes | Everyday work | llama.cpp, MLX | Qwen Community 1.0 |
+| [Qwen 3.8 Flash Next (180B-A6B, 4-bit)](https://gezel.com/docs/model/qwen3.8-flash-next-iq4/) | [94% general (NVIDIA GB10)](https://gezel.com/docs/model/qwen3.8-flash-next-iq4/#measured-results) | Not yet | 93.7 GB | 262K | Yes | Everyday work | llama.cpp | Qwen Community 1.0 |
 | [Qwen 3.8 Flash Next (180B-A6B, IQ2_XXS/Q2_K, DS4)](https://gezel.com/docs/model/qwen3.8-flash-next-q2/) | [97% general (NVIDIA GB10)](https://gezel.com/docs/model/qwen3.8-flash-next-q2/#measured-results) | Not yet | 147.8 GB | 262K | Yes | Everyday work | DwarfStar | Qwen Community 1.0 |
 | [Qwen 3.8 Flash Next (180B-A6B, IQ3_XXS)](https://gezel.com/docs/model/qwen3.8-flash-next-iq3/) | [94% general (NVIDIA GB10)](https://gezel.com/docs/model/qwen3.8-flash-next-iq3/#measured-results) | Not yet | 82.0 GB | 262K | Yes | Everyday work | llama.cpp | Qwen Community 1.0 |
+| [Qwen4 (35B-A3B, Q4)](https://gezel.com/docs/model/qwen4-35b-a3b-q4/) | Not yet | Not yet | 32.9 GB | 262K | Yes | Everyday work | llama.cpp, MLX | Apache 2.0 |
 | [Spark-X2.6 (4B, Q4)](https://gezel.com/docs/model/spark-x2.6-4b-q4/) | [73% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/spark-x2.6-4b-q4/#measured-results) | Not yet | 3.5 GB | 262K | Yes | Everyday work | llama.cpp | Apache 2.0 |
 | [Talkie 1930 (13B, Q4)](https://gezel.com/docs/model/talkie-1930-13b-q4/) | Not yet | Not yet | 8.6 GB | 2K | No | Everyday work | llama.cpp | Apache 2.0 |
 | [Ternary Bonsai 2.5 27B (2-bit)](https://gezel.com/docs/model/ternary-bonsai-2.5-27b-q2/) | [94% general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/ternary-bonsai-2.5-27b-q2/#measured-results) | Not yet | 7.9 GB | 262K | Yes | Everyday work | llama.cpp | Apache 2.0 |
 | [Ternary Bonsai 27B (2-bit)](https://gezel.com/docs/model/ternary-bonsai-27b-q2/) | Not yet | Not yet | 8.5 GB | 262K | Yes | Everyday work | MLX | Apache 2.0 |
 | [Underdog Saluki 1.0 (27B, IQ2 mix)](https://gezel.com/docs/model/underdog-saluki-27b-iq2-mix/) | [19/22 general (NVIDIA GeForce RTX 5070 Ti Laptop GPU)](https://gezel.com/docs/model/underdog-saluki-27b-iq2-mix/#measured-results) | Not yet | 7.9 GB | 262K | Yes | Everyday work | llama.cpp | Apache 2.0 |
 
-## Image models (14)
+## Image models (15)
 
 Models Gezel can use to draw pictures, icons and illustrations. Gezel works out what each one needs from its files and offers only the ones your machine can run.
 
@@ -97,6 +99,7 @@ Models Gezel can use to draw pictures, icons and illustrations. Gezel works out 
 | [Krea 2 Turbo (Q6)](https://huggingface.co/krea/Krea-2-Turbo) | 10.6 GB | No | Krea 2 Community |
 | [Krea 2 Turbo (Q8)](https://huggingface.co/krea/Krea-2-Turbo) | 13.7 GB | No | Krea 2 Community |
 | [Ming Image 0.1 Design (BF16)](https://huggingface.co/inclusionAI/Ming-Image-0.1-Design) | 12.3 GB | Yes | MIT |
+| [Ming Image 0.2 Design (Q8)](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | 6.5 GB | Yes | MIT |
 | [MOSS-Image SFT (Q4)](https://huggingface.co/OpenMOSS-Team/MOSS-Image-SFT) | 3.3 GB | Yes | Apache 2.0 |
 | [Qwen Image Edit 2511 (Q4)](https://huggingface.co/Qwen/Qwen-Image-Edit-2511) | 13.2 GB | Yes | Apache 2.0 |
 | [SD-Turbo](https://huggingface.co/stabilityai/sd-turbo) | 5.2 GB | Yes | Stability Community |

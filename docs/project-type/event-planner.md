@@ -8,4 +8,4 @@ Plan the wedding, the milestone birthday, the reunion. A composed event planner 
 | --- | --- |
 | ceremoniemeester | Yes — leads the project |
 
-**Plans it installs:** `runbook`
+**Plans it installs:** `celebration-day-plan`

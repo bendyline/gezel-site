@@ -51,7 +51,7 @@ window.demoChat = (function () {
       var day = dayIn(asked) || DAYS.find(function (d) { return !s.days[d]; }) || 'sunday';
       var idea = bestIdea(s);
       var missing = idea.uses.filter(function (u) { return !stocked(s.records, u); });
-      return ctx.invoke('set_menu', { day: day, meal: idea.meal }, title(day) + ': ' + idea.meal).then(function () {
+      return ctx.invoke('page_set_menu', { day: day, meal: idea.meal, ingredients: idea.uses.join(', ') }, title(day) + ': ' + idea.meal).then(function () {
         var planned = DAYS.filter(function (d) { return d === day || s.days[d]; }).length;
         var was = s.days[day] ? ' instead of ' + String(s.days[day]).toLowerCase() : '';
         return title(day) + ' is **' + idea.meal.toLowerCase() + '**' + was + '. ' +
@@ -64,13 +64,8 @@ window.demoChat = (function () {
   }
 
   function groceries(ctx) {
-    return ctx.invoke('grocery_list', {}, 'Low and out items').then(function () {
-      return state(ctx);
-    }).then(function (s) {
-      var gap = s.records.filter(function (r) { return r.status === 'low' || r.status === 'out'; });
-      if (!gap.length) return 'Nothing is low or out, so you can skip the store this week.';
-      return 'One run covers it:\n\n' + gap.map(function (r) { return '- ' + itemName(r) + ' (' + r.status + ')'; }).join('\n') +
-        '\n\nThe week’s dinners lean on what’s stocked, so that’s the whole list.';
+    return ctx.invoke('grocery_list', {}, 'Check dinners and pantry').then(function (result) {
+      return (result.output || result).summary;
     });
   }
 
