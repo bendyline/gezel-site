@@ -23,11 +23,30 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-flash-next-iq4 · llama.cpp | General capability | 33/33 (100%) | 29.6 tok/s | 749.3 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-flash-next-iq4 · llama.cpp | Office and knowledge work | 33/39 (85%) | 29.1 tok/s | 737.0 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-flash-next-iq4 · llama.cpp | Engineering work | 28/30 (93%) | 29.4 tok/s | 752.3 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-flash-next-iq4 · llama.cpp | Complex workflows | 22/27 (81%) | 29.1 tok/s | 740.3 tok/s |
 | [2026-09-18 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-18-dgx-spark-class/) | qwen3.8-flash-next-iq4 · llama.cpp | General capability | 31/33 (94%) | 25.8 tok/s | 480.0 tok/s |
 | [2026-09-18 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-18-dgx-spark-class/) | qwen3.8-flash-next-q2 · DwarfStar | General capability | 32/33 (97%) | 27.1 tok/s | 433.0 tok/s |
 | [2026-09-08 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-07-dgx-spark-class/) | qwen3.8-flash-next-iq4 · llama.cpp | General capability | 33/33 (100%) | 24.5 tok/s | 380.0 tok/s |
 | [2026-09-08 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-07-dgx-spark-class/) | qwen3.8-flash-next-iq4 · llama.cpp | Office and knowledge work | 35/39 (90%) | 24.5 tok/s | 380.0 tok/s |
 | [2026-09-08 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-07-dgx-spark-class/) | qwen3.8-flash-next-iq4 · llama.cpp | Engineering work | 15/26 (58%) | 24.3 tok/s | 420.0 tok/s |
 | [2026-09-08 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-09-07-dgx-spark-class/) | qwen3.8-flash-next-iq4 · llama.cpp | Complex workflows | 16/27 (59%) | 24.3 tok/s | 416.0 tok/s |
+
+## Docbench
+
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **83** (95% range 82–85, band 1). DocBlocks could use 100% of its answers.
+
+| Group | Score | 95% range |
+| --- | --- | --- |
+| Review and feedback | 73 | 67–78 |
+| Writing new content | 91 | 89–93 |
+| Diagrams and illustrations | 88 | 86–89 |
+| Presentations | 88 | 84–91 |
+| Study aids | 77 | 73–80 |
+| Narration cleanup | 90 | 85–95 |
+
+In general review it found, per document, 3.0 small fixes, 1.5 moderate changes and 0.5 substantial ones, and added 0.0 trivial and 0.5 wrong suggestions.
 
 [The model’s own page](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

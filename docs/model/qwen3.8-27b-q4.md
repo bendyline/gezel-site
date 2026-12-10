@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | General capability | 33/33 (100%) | 41.1 tok/s | 855.4 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | Office and knowledge work | 38/39 (97%) | 38.9 tok/s | 839.2 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | Engineering work | 30/30 (100%) | 35.9 tok/s | 852.8 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | Complex workflows | 26/27 (96%) | 34.4 tok/s | 821.6 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | General capability | 32/33 (97%) | 39.9 tok/s | 841.4 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | Office and knowledge work | 37/39 (95%) | 38.7 tok/s | 839.4 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | Engineering work | 29/30 (97%) | 36.9 tok/s | 844.0 tok/s |
@@ -114,17 +118,21 @@ Observed prefill summarizes partial chat-event rates within each trial. It is no
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-11-11 on llama.cpp: **81** (95% range 79–82, band 1). DocBlocks could use 100% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **82** (95% range 81–83, band 2). DocBlocks could use 100% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 72 | 67–75 |
-| Writing new content | 89 | 86–91 |
-| Diagrams and illustrations | 82 | 77–87 |
-| Presentations | 89 | 87–92 |
-| Study aids | 74 | 72–77 |
-| Narration cleanup | 86 | 81–92 |
+| Review and feedback | 71 | 67–75 |
+| Writing new content | 88 | 85–90 |
+| Diagrams and illustrations | 87 | 84–89 |
+| Presentations | 89 | 86–92 |
+| Study aids | 76 | 74–78 |
+| Narration cleanup | 92 | 90–95 |
 
-In general review it found, per document, 2.8 small fixes, 2.0 moderate changes and 0.3 substantial ones, and added 0.0 trivial and 0.0 wrong suggestions.
+In general review it found, per document, 2.8 small fixes, 2.0 moderate changes and 0.0 substantial ones, and added 0.5 trivial and 0.0 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-11-11, pack 0.2.1: 81
 
 [The model’s own page](https://huggingface.co/Qwen/Qwen3.8-27B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

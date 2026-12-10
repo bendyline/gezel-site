@@ -1690,6 +1690,9 @@
     "role-template/schrijfmaat": {
       "specHash": "2261127a9738654f1bbf17f41f01337fda6ea62c98e704c984cc5671d01e47c0"
     },
+    "model-scorecard/2026-12-04-spark-native-0-1-66": {
+      "specHash": "2351c95c0caf7cee65be21438b3725e9862749ea75d225fbd36eea6a6ded3c99"
+    },
     "model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63": {
       "specHash": "2955a6589fdc68613736b075bd5a46963c3cff31a172b624224a6b06f7ccc242"
     },

@@ -23,6 +23,10 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | General capability | 33/33 (100%) | 41.1 tok/s | 855.4 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | Office and knowledge work | 38/39 (97%) | 38.9 tok/s | 839.2 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | Engineering work | 30/30 (100%) | 35.9 tok/s | 852.8 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | qwen3.8-27b-q4 · llama.cpp | Complex workflows | 26/27 (96%) | 34.4 tok/s | 821.6 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | General capability | 32/33 (97%) | 39.9 tok/s | 841.4 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | Office and knowledge work | 37/39 (95%) | 38.7 tok/s | 839.4 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | qwen3.8-27b-q4 · llama.cpp | Engineering work | 29/30 (97%) | 36.9 tok/s | 844.0 tok/s |

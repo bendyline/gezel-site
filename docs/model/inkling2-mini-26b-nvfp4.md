@@ -23,9 +23,28 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 | Round | Build | Task set | Passed | Output speed | Prefill speed |
 | --- | --- | --- | --- | --- | --- |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | inkling2-mini-26b-nvfp4 · llama.cpp | General capability | 31/33 (94%) | 54.8 tok/s | 624.0 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | inkling2-mini-26b-nvfp4 · llama.cpp | Office and knowledge work | 39/39 (100%) | 52.8 tok/s | 608.5 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | inkling2-mini-26b-nvfp4 · llama.cpp | Engineering work | 30/30 (100%) | 52.4 tok/s | 605.4 tok/s |
+| [2026-12-05 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-12-04-spark-native-0-1-66/) | inkling2-mini-26b-nvfp4 · llama.cpp | Complex workflows | 22/27 (81%) | 50.7 tok/s | 584.9 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | inkling2-mini-26b-nvfp4 · llama.cpp | General capability | 33/33 (100%) | 46.2 tok/s | 454.9 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | inkling2-mini-26b-nvfp4 · llama.cpp | Office and knowledge work | 37/39 (95%) | 43.7 tok/s | 441.1 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | inkling2-mini-26b-nvfp4 · llama.cpp | Engineering work | 28/30 (93%) | 43.3 tok/s | 408.8 tok/s |
 | [2026-11-27 · DGX Spark Class](https://gezel.com/docs/model-scorecard/2026-11-27-spark-inkling-qwen/) | inkling2-mini-26b-nvfp4 · llama.cpp | Complex workflows | 18/27 (67%) | 40.2 tok/s | 346.9 tok/s |
+
+## Docbench
+
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **85** (95% range 84–87, band 1). DocBlocks could use 100% of its answers.
+
+| Group | Score | 95% range |
+| --- | --- | --- |
+| Review and feedback | 78 | 73–83 |
+| Writing new content | 90 | 88–92 |
+| Diagrams and illustrations | 89 | 87–91 |
+| Presentations | 88 | 85–92 |
+| Study aids | 78 | 75–82 |
+| Narration cleanup | 93 | 91–96 |
+
+In general review it found, per document, 2.5 small fixes, 1.8 moderate changes and 1.3 substantial ones, and added 0.5 trivial and 1.0 wrong suggestions.
 
 [The model’s own page](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

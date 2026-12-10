@@ -28,4 +28,19 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 | [2026-11-27 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63/) | spark-x2.6-4b-q4 · llama.cpp | Engineering work | 24/30 (80%) | 86.4 tok/s | 4105.9 tok/s |
 | [2026-11-27 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M](https://gezel.com/docs/model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63/) | spark-x2.6-4b-q4 · llama.cpp | Complex workflows | 17/27 (63%) | 79.7 tok/s | 3442.4 tok/s |
 
+## Docbench
+
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **66** (95% range 64–68, band 4). DocBlocks could use 94% of its answers.
+
+| Group | Score | 95% range |
+| --- | --- | --- |
+| Review and feedback | 31 | 24–38 |
+| Writing new content | 84 | 81–87 |
+| Diagrams and illustrations | 73 | 68–77 |
+| Presentations | 81 | 78–83 |
+| Study aids | 71 | 68–73 |
+| Narration cleanup | 87 | 81–92 |
+
+In general review it found, per document, 1.7 small fixes, 0.0 moderate changes and 0.0 substantial ones, and added 2.7 trivial and 0.3 wrong suggestions.
+
 [The model’s own page](https://huggingface.co/XHToken/Spark-X2.6-4B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

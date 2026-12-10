@@ -31,6 +31,34 @@ Sometimes a fix to Gezel changes what a model can do, such as a model that could
 
 ## Results
 
+**2026-12-06 · M5 Max · Apple M5 Max (integrated GPU) · 128 GB · llama-cpp · pack 0.5.0 · judged by claude-opus-5-5**
+
+| Band | Model | Size | Docbench | 95% range | Review | Writing | Pictures | Slides | Study | Narration | Usable |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Inkling 2 Mini (26B-A3B, NVFP4) | 26B | **85** | 84–87 | 78 | 90 | 89 | 88 | 78 | 93 | 100% |
+| 1 | Qwen 3.8 Flash Next (180B-A6B, 4-bit) | 180B | **83** | 82–85 | 73 | 91 | 88 | 88 | 77 | 90 | 100% |
+| 2 | Qwen 3.8 (27B, Q4) | 27B | **82** | 81–83 | 71 | 88 | 87 | 89 | 76 | 92 | 100% |
+| 2 | Qwen4 (35B-A3B, Q4) | 35B | **80** | 77–83 | 63 | 88 | 87 | 87 | 78 | 93 | 99% |
+| 3 | Gemma 4 (E4B, Q4) | 8B | **76** | 74–77 | 56 | 86 | 83 | 86 | 72 | 88 | 100% |
+| 3 | MiniCPM5 (15B-A2.5B, Q4) | 15B | **75** | 74–77 | 56 | 87 | 75 | 81 | 78 | 93 | 100% |
+| 4 | Spark-X2.6 (4B, Q4) | 4B | **66** | 64–68 | 31 | 84 | 73 | 81 | 71 | 87 | 94% |
+
+Suggestions per document in general review (moderate-quality drafts):
+
+| Model | Small fixes | Moderate | Substantial | Trivial | Wrong |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Inkling 2 Mini (26B-A3B, NVFP4) | 2.5 | 1.8 | 1.3 | 0.5 | 1.0 |
+| Qwen 3.8 Flash Next (180B-A6B, 4-bit) | 3.0 | 1.5 | 0.5 | 0.0 | 0.5 |
+| Qwen 3.8 (27B, Q4) | 2.8 | 2.0 | 0.0 | 0.5 | 0.0 |
+| Qwen4 (35B-A3B, Q4) | 3.0 | 2.0 | 0.0 | 1.0 | 0.0 |
+| Gemma 4 (E4B, Q4) | 2.5 | 0.8 | 0.0 | 1.3 | 0.3 |
+| MiniCPM5 (15B-A2.5B, Q4) | 2.8 | 0.5 | 0.3 | 1.8 | 0.5 |
+| Spark-X2.6 (4B, Q4) | 1.7 | 0.0 | 0.0 | 2.7 | 0.3 |
+
+docbench 0.5.0 · public fixtures d56a21c9a580 · 32768-token launch context · judge claude-opus-5-5 (prompt v2) · prompts dated 2026-11-10
+
+### Earlier docbench round — 2026-11-11
+
 **2026-11-11 · NVIDIA RTX Spark N1X (6144-core GPU, 20-core CPU) · NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU) · 23 GB · llama-cpp · pack 0.2.1 · judged by claude-opus-5-5**
 
 | Band | Model | Size | Docbench | 95% range | Review | Writing | Pictures | Slides | Study | Narration | Usable |
@@ -46,55 +74,16 @@ Sometimes a fix to Gezel changes what a model can do, such as a model that could
 | 3 | Nemotron 3.5 Bolt (E4B, Q4) | 8B | **69** | 67–72 | 50 | 85 | 66 | 82 | 68 | 83 | 99% |
 | 4 | Granite 4.2 (8B, Q4) | 8B | **66** | 63–68 | 38 | 82 | 69 | 82 | 67 | 76 | 96% |
 | 4 | Gemma 4 (E2B, Q4) | 2.3B | **64** | 61–66 | 40 | 74 | 69 | 80 | 65 | 72 | 97% |
-| 4 | Nanbeige 4.2 (3B, Q4) (re-measured below) | 3B | **61** | 59–63 | 49 | 82 | 73 | 0 | 69 | 78 | 94% |
+| 4 | Nanbeige 4.2 (3B, Q4) | 3B | **61** | 59–63 | 49 | 82 | 73 | 0 | 69 | 78 | 94% |
 | 5 | MiniCPM5 (2B, Q4) | 2B | **59** | 57–62 | 35 | 74 | 60 | 75 | 59 | 75 | 97% |
 | 5 | Granite 4.2 (3B, Q4) | 3B | **59** | 56–61 | 34 | 74 | 60 | 78 | 59 | 67 | 98% |
-| 5 | GPT-OSS (20B, MoE, Q4) (re-measured below) | 20B | **58** | 54–62 | 22 | 82 | 66 | 67 | 70 | 33 | 86% |
+| 5 | GPT-OSS (20B, MoE, Q4) | 20B | **58** | 54–62 | 22 | 82 | 66 | 67 | 70 | 33 | 86% |
 | 5 | Qwen 3.5 (2B, Q4) | 2B | **56** | 53–58 | 30 | 74 | 51 | 75 | 56 | 71 | 95% |
 | 5 | LFM3 (1.7B, Q4) | 1.7B | **55** | 52–58 | 30 | 68 | 70 | 76 | 57 | 13 | 92% |
 | 6 | Llama 3.2 (3B, Q4) | 3B | **54** | 51–56 | 32 | 66 | 56 | 64 | 53 | 68 | 94% |
 | 7 | LFM2.5 (2.6B, Q4) | 2.6B | **47** | 44–49 | 40 | 72 | 50 | 0 | 57 | 0 | 85% |
 | 7 | Qwen 3.5 (0.8B, Q4) | 0.8B | **43** | 40–45 | 20 | 56 | 32 | 70 | 46 | 67 | 88% |
 | 8 | MiniCPM5 (1B, Q4) | 1B | **37** | 35–40 | 14 | 54 | 32 | 63 | 34 | 48 | 85% |
-
-Suggestions per document in general review (moderate-quality drafts):
-
-| Model | Small fixes | Moderate | Substantial | Trivial | Wrong |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Qwen 3.8 (27B, Q4) | 2.8 | 2.0 | 0.3 | 0.0 | 0.0 |
-| Qwen 3.8 (27B, Q2) | 2.8 | 1.5 | 0.3 | 0.8 | 0.0 |
-| Gemma 4 (12B, Q4) | 2.5 | 1.5 | 0.5 | 0.3 | 0.0 |
-| Qwen 3.6 (35B-A3B, Q4) | 2.7 | 1.3 | 0.3 | 0.3 | 0.3 |
-| Ornith 1.5 (9B, Q4) | 2.5 | 0.8 | 0.3 | 2.0 | 1.0 |
-| Gemma 4 (E4B, Q4) | 2.3 | 1.0 | 0.0 | 0.8 | 0.5 |
-| Qwen 3.5 (9B, Q4) | 1.8 | 1.0 | 0.8 | 0.5 | 0.5 |
-| Qwen 3.5 (4B, Q4) | 1.0 | 0.3 | 0.3 | 0.8 | 0.8 |
-| Nemotron 3.5 Bolt (E4B, Q4) | 1.8 | 0.3 | 0.0 | 0.5 | 1.0 |
-| Granite 4.2 (8B, Q4) | 2.7 | 1.3 | 0.0 | 1.3 | 0.0 |
-| Gemma 4 (E2B, Q4) | 1.3 | 0.8 | 0.0 | 1.3 | 1.5 |
-| Nanbeige 4.2 (3B, Q4) | 1.8 | 0.5 | 0.3 | 1.3 | 1.0 |
-| MiniCPM5 (2B, Q4) | 1.7 | 0.3 | 0.3 | 1.3 | 1.3 |
-| Granite 4.2 (3B, Q4) | 0.5 | 0.0 | 0.0 | 0.5 | 0.0 |
-| GPT-OSS (20B, MoE, Q4) | 4.0 | 0.0 | 0.0 | 1.0 | 1.0 |
-| Qwen 3.5 (2B, Q4) | 1.3 | 0.3 | 0.0 | 1.3 | 0.8 |
-| LFM3 (1.7B, Q4) | 3.0 | 0.3 | 0.0 | 4.0 | 3.3 |
-| Llama 3.2 (3B, Q4) | 0.8 | 1.0 | 0.3 | 1.5 | 1.0 |
-| LFM2.5 (2.6B, Q4) | 2.5 | 0.3 | 0.0 | 1.0 | 0.3 |
-| Qwen 3.5 (0.8B, Q4) | 0.7 | 0.0 | 0.0 | 3.3 | 0.3 |
-| MiniCPM5 (1B, Q4) | 0.0 | 0.0 | 0.3 | 3.3 | 1.0 |
-
-docbench 0.2.1 · public fixtures 27f9a7ba3ea4 · 32768-token launch context · judge claude-opus-5-5 (prompt v2) · prompts dated 2026-11-10
-
-### Focused re-run — 2026-11-12
-
-**2026-11-12 · NVIDIA RTX Spark N1X (6144-core GPU, 20-core CPU) · NVIDIA RTX Spark N1X (6144-core Blackwell RTX GPU) · 23 GB · llama-cpp · pack 0.2.2 · judged by claude-opus-5-5**
-
-| Band | Model | Size | Docbench | 95% range | Review | Writing | Pictures | Slides | Study | Narration | Usable |
-| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 3 | Nanbeige 4.2 (3B, Q4) | 3B | **71** | 69–73 | 53 | 83 | 71 | 83 | 69 | 79 | 97% |
-| 3 | GPT-OSS (20B, MoE, Q4) | 20B | **67** | 64–69 | 40 | 83 | 73 | 79 | 67 | 75 | 97% |
-
-Focused re-run of nanbeige4.2-3b-q4, gpt-oss-20b-q4 beside docbench-sweep-0.2.1-2026-11-10, after fixes to how Gezel serves them; bands place them in that round's field · docbench 0.2.2 · public fixtures 27f9a7ba3ea4 · 32768-token launch context · judge claude-opus-5-5 (prompt v2) · prompts dated 2026-11-10
 
 ## How the reviewer is checked
 

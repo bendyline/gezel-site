@@ -129,13 +129,25 @@
 <div class="hb-table-scroll"><table><thead><tr><th>At a glance</th><th></th></tr></thead><tbody><tr><td>Made by</td><td>Qwen</td></tr><tr><td>Download size</td><td>32.9 GB</td></tr><tr><td>Parameters</td><td>35B</td></tr><tr><td>Quantization</td><td>Q4_K_M</td></tr><tr><td>Context window</td><td>262K tokens</td></tr><tr><td>Uses tools</td><td>Yes</td></tr><tr><td>Best for</td><td>Everyday work</td></tr><tr><td>Runs on</td><td>llama.cpp, MLX</td></tr><tr><td>License</td><td>Apache 2.0</td></tr><tr><td>Added to the catalog</td><td>2026-12-04</td></tr></tbody></table></div>
 <p>Gezel downloads this model the first time it is needed, checks the file against its published hash, and applies tuned settings for it.</p>
 <h2 id="measured-results">Measured results</h2>
-<p>Not measured yet. No <a href="../../model-scorecard/">scorecard</a> round has run this model or another build of it, which is not a verdict either way. <a href="../../how-we-test-models/">How we test models</a> explains what a round measures, and you can run the same tests on your own machine:</p>
-<pre class="squisq-code-block"><code class="language-sh">gezel bench --model qwen4-35b-a3b-q4</code></pre>
+<p>Every <a href="../../model-scorecard/">scorecard</a> round that ran this model or another build of it, newest first. Each round is one machine, one day, one version of Gezel and one version of the tests, so <strong>rounds are not comparable with each other</strong>: a change to any of those can move a score without the model changing. Where a task ran fewer than three times, the result is a count rather than a percentage. <a href="../../how-we-test-models/">How we test models</a> explains what each set contains.</p>
+<div class="hb-table-scroll"><table><thead><tr><th>Round</th><th>Build</th><th>Task set</th><th>Passed</th><th>Output speed</th><th>Prefill speed</th></tr></thead><tbody><tr><td><a href="../../model-scorecard/2026-12-04-spark-native-0-1-66/">2026-12-05 · DGX Spark Class</a></td><td>qwen4-35b-a3b-q4 · llama.cpp</td><td>General capability</td><td>33/33 (100%)</td><td>52.4 tok/s</td><td>1904.5 tok/s</td></tr><tr><td><a href="../../model-scorecard/2026-12-04-spark-native-0-1-66/">2026-12-05 · DGX Spark Class</a></td><td>qwen4-35b-a3b-q4 · llama.cpp</td><td>Office and knowledge work</td><td>39/39 (100%)</td><td>52.1 tok/s</td><td>1863.4 tok/s</td></tr><tr><td><a href="../../model-scorecard/2026-12-04-spark-native-0-1-66/">2026-12-05 · DGX Spark Class</a></td><td>qwen4-35b-a3b-q4 · llama.cpp</td><td>Engineering work</td><td>29/30 (97%)</td><td>52.1 tok/s</td><td>1870.4 tok/s</td></tr><tr><td><a href="../../model-scorecard/2026-12-04-spark-native-0-1-66/">2026-12-05 · DGX Spark Class</a></td><td>qwen4-35b-a3b-q4 · llama.cpp</td><td>Complex workflows</td><td>23/27 (85%)</td><td>51.7 tok/s</td><td>1838.2 tok/s</td></tr></tbody></table></div>
+<h2 id="docbench">Docbench</h2>
+<p>How well this build does DocBlocks’ document work, judged from 0 to 100 in the <a href="../../docbench/">docbench</a> round of 2026-12-06 on llama.cpp: <strong>80</strong> (95% range 77–83, band 2). DocBlocks could use 99% of its answers.</p>
+<div class="hb-table-scroll"><table><thead><tr><th>Group</th><th>Score</th><th>95% range</th></tr></thead><tbody><tr><td>Review and feedback</td><td>63</td><td>53–73</td></tr><tr><td>Writing new content</td><td>88</td><td>85–91</td></tr><tr><td>Diagrams and illustrations</td><td>87</td><td>85–89</td></tr><tr><td>Presentations</td><td>87</td><td>83–90</td></tr><tr><td>Study aids</td><td>78</td><td>74–81</td></tr><tr><td>Narration cleanup</td><td>93</td><td>91–95</td></tr></tbody></table></div>
+<p>In general review it found, per document, 3.0 small fixes, 2.0 moderate changes and 0.0 substantial ones, and added 1.0 trivial and 0.0 wrong suggestions.</p>
 <p><a href="https://huggingface.co/Qwen/Qwen4-35B-A3B">The model’s own page</a> · <a href="../../model-catalog/">Every model</a> · <a href="../../model-scorecard/">Model scorecard</a></p>
 </article>
 <p class="hb-watch"><a href="watch.html">Watch this article as a slideshow</a> · <a href="../qwen4-35b-a3b-q4.md">Read it as markdown, for AI agents</a></p>
 </main>
-
+<aside class="hb-onthispage">
+<nav aria-label="On this page">
+<h2>On this page</h2>
+<ul>
+<li class="hb-h2"><a href="#measured-results">Measured results</a></li>
+<li class="hb-h2"><a href="#docbench">Docbench</a></li>
+</ul>
+</nav>
+</aside>
 </div>
 <footer class="hb-footer">
 <p><a href="../../">Gezel Help</a> — documentation for gezel, a crew of AI companions that works for you, from your own computer.</p>
