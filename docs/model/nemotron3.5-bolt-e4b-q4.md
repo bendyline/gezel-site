@@ -13,7 +13,7 @@ NVIDIA's conversational model built on Gemma 4 E4B, with native tool calling, op
 | Best for | Everyday work |
 | Runs on | llama.cpp |
 | License | OpenMDW 1.1 |
-| Added to the catalog | 2026-11-07 |
+| Added to the catalog | 2026-12-10 |
 
 Gezel downloads this model the first time it is needed, checks the file against its published hash, and applies tuned settings for it.
 

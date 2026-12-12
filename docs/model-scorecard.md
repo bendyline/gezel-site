@@ -10,9 +10,13 @@
 <div class="hb-scorecard-controls" data-hb-scorecard-controls="1"></div>
 <h3 class="hb-scorecard-runs-title">Test rounds</h3>
 <ul class="hb-scorecard-runs" data-hb-scorecard-runs="1">
-<li class="hb-scorecard-round hb-scorecard-run" data-hb-round="2026-12-04-spark-native-0-1-66" data-hb-round-label="2026-12-05" data-hb-date="2026-12-05" data-hb-hardware="linux" data-hb-hardware-label="Linux" data-hb-models="inkling2-mini-26b-nvfp4 minicpm5-15b-a2.5b qwen3.8-27b qwen3.8-flash-next qwen4-35b-a3b" data-hb-tiers="medium large" data-hb-latest="1">
+<li class="hb-scorecard-round hb-scorecard-run" data-hb-round="2026-12-09-spark-qwen4-sizes" data-hb-round-label="2026-12-09" data-hb-date="2026-12-09" data-hb-hardware="linux" data-hb-hardware-label="Linux" data-hb-models="qwen4-35b-a3b qwen4-35b-a3b-q4-ud" data-hb-tiers="medium" data-hb-latest="1">
+<a class="hb-scorecard-run-link" href="../model-scorecard/2026-12-09-spark-qwen4-sizes/">2026-12-09 · DGX Spark Class</a>
+<span class="hb-scorecard-run-meta">Latest round · Arm Cortex-X925 + Cortex-A725 (20 cores) · NVIDIA GB10 · 122 GB · 2 models · General capability, Office and knowledge work, Engineering work, Complex workflows</span>
+</li>
+<li class="hb-scorecard-round hb-scorecard-run" data-hb-round="2026-12-04-spark-native-0-1-66" data-hb-round-label="2026-12-05" data-hb-date="2026-12-05" data-hb-hardware="linux" data-hb-hardware-label="Linux" data-hb-models="inkling2-mini-26b-nvfp4 minicpm5-15b-a2.5b qwen3.8-27b qwen3.8-flash-next qwen4-35b-a3b" data-hb-tiers="medium large">
 <a class="hb-scorecard-run-link" href="../model-scorecard/2026-12-04-spark-native-0-1-66/">2026-12-05 · DGX Spark Class</a>
-<span class="hb-scorecard-run-meta">Latest round · Arm Cortex-X925 + Cortex-A725 (20 cores) · NVIDIA GB10 · 122 GB · 5 models · General capability, Office and knowledge work, Engineering work, Complex workflows</span>
+<span class="hb-scorecard-run-meta">Earlier round · Arm Cortex-X925 + Cortex-A725 (20 cores) · NVIDIA GB10 · 122 GB · 5 models · General capability, Office and knowledge work, Engineering work, Complex workflows</span>
 </li>
 <li class="hb-scorecard-round hb-scorecard-run" data-hb-round="2026-11-27-windows-spark-bonsai-native-0-1-63" data-hb-round-label="2026-11-27 · Windows" data-hb-date="2026-11-27" data-hb-hardware="windows" data-hb-hardware-label="Windows" data-hb-models="spark-x2.6-4b ternary-bonsai-2.5-27b" data-hb-tiers="medium tiny">
 <a class="hb-scorecard-run-link" href="../model-scorecard/2026-11-27-windows-spark-bonsai-native-0-1-63/">2026-11-27 · win32 · AMD Ryzen AI 9 HX 370 w/ Radeon 890M</a>

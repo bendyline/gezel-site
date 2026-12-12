@@ -46,10 +46,10 @@ Module scripts defer, so wire DOM lookups to run after parse — an init functio
 
 | Tool group | Purpose | Tools |
 | --- | --- | --- |
-| Workspace File Reading | Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
+| Workspace File Reading | Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
 | Workspace File Writing | Create, write, surgically edit, rename, and delete files in the project workspace | `write_file`, `append_to_file`, `replace_in_file`, `replace_lines`, `apply_patch`, `insert_at_marker`, `copy_artifact_to_workspace`, `make_dir`, `delete_path`, `rename`, `copy_path` |
 | Code Intelligence | Navigate and understand the codebase via the workspace index instead of reading whole files: outline a file's symbols, jump to a definition, read just one symbol's source, find usages, and map the repo | `outline_file`, `find_symbol`, `read_symbol`, `find_references`, `map_repo`, `search_code`, `file_review`, `list_file_issues`, `set_file_issue_status` |
-| Code Execution | Run Node scripts, npm install, run package scripts, invoke npx | `run_nodejs_script`, `derive_file`, `npm_install`, `run_npx`, `run_installed_script`, `run_package_script`, `list_packages`, `list_package_scripts`, `list_scripts`, `get_script_run` |
+| Code Execution | Run Node scripts, npm install, run package scripts, invoke npx | `run_command`, `read_command_output`, `stop_command`, `run_nodejs_script`, `derive_file`, `npm_install`, `run_npx`, `run_installed_script`, `run_package_script`, `list_packages`, `list_package_scripts`, `list_scripts`, `get_script_run` |
 | Git & GitHub | Run read-only git commands inside the project workspace, inspect GitHub pull requests, post review comments, open PRs, and check workflow status for linked project repositories | `run_git`, `github_pr_list`, `github_pr_view`, `github_pr_files`, `github_pr_file`, `github_pr_diff`, `github_pr_comments`, `github_pr_comment`, `github_pr_create`, `github_workflow_runs`, `github_check_status` |
 | Task Management | Create, assign, advance, and report on tasks | `list_tasks`, `get_task`, `list_craftbooks`, `suggest_craftbook`, `import_skill`, `create_task`, `start_plan`, `invoke_craftbook`, `update_task`, `set_outcomes`, `verify_outcome`, `add_verification_step`, `set_task_status`, `activate_task`, `list_task_children`, `add_task_step`, `advance_task_step`, `assign_task`, `read_task_notes`, `write_task_note`, `spawn_task_instances` |
 | Project Artifacts | Project-scoped read-write outputs (reports, scratch files, scripts a gezel produces, and large outputs auto-saved by tools that exceed the inline cap) | `list_artifacts`, `read_artifact`, `read_artifacts`, `write_artifact`, `grep_artifact` |
@@ -62,21 +62,21 @@ Module scripts defer, so wire DOM lookups to run after parse — an init functio
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 86 of 88 tools — trimmed: User Interaction (1 of 3) |
-| small | 5–12B | full kit (88 tools) |
-| medium | 12–45B | full kit (88 tools) |
-| large | 45B and up | full kit (88 tools) |
-| cloud | hosted | full kit (88 tools) |
+| tiny | under 5B | 90 of 92 tools — trimmed: User Interaction (1 of 3) |
+| small | 5–12B | full kit (92 tools) |
+| medium | 12–45B | full kit (92 tools) |
+| large | 45B and up | full kit (92 tools) |
+| cloud | hosted | full kit (92 tools) |
 
 ### As models grow
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 86 of 88 tools — trimmed: User Interaction (1 of 3) |
-| small | 5–12B | full kit (88 tools) |
-| medium | 12–45B | full kit (88 tools) |
-| large | 45B and up | full kit (88 tools) |
-| cloud | hosted | full kit (88 tools) |
+| tiny | under 5B | 90 of 92 tools — trimmed: User Interaction (1 of 3) |
+| small | 5–12B | full kit (92 tools) |
+| medium | 12–45B | full kit (92 tools) |
+| large | 45B and up | full kit (92 tools) |
+| cloud | hosted | full kit (92 tools) |
 
 ## Plans they run well
 

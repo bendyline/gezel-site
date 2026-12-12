@@ -1,6 +1,6 @@
 # MiniCPM5 (15B-A2.5B, Q4)
 
-OpenBMB's MiniCPM5 mixture-of-experts model: 15B parameters with 2.5B active per token, so it runs at the speed of a small model. Post-trained with RL and on-policy distillation for tool use, coding, agent work and long context. Its context cache is small, about 1.9 GB at 64K tokens in FP16. The Q4 download is 9.1 GB. Text-only, with adjustable thinking, native tool calling, and English + Chinese.
+OpenBMB's MiniCPM5 mixture-of-experts model: 15B parameters with 2.5B active per token, so it runs at the speed of a small model. Post-trained with RL and on-policy distillation for tool use, coding, agent work and long context. Its context cache is small, about 1.8 GB at 64K tokens in FP16. The Q4 download is 8.5 GB. Text-only, with adjustable thinking, native tool calling, and English + Chinese.
 
 | At a glance | |
 | --- | --- |
@@ -30,17 +30,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **75** (95% range 74–77, band 3). DocBlocks could use 100% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **73** (95% range 69–76, band 4). DocBlocks could use 93% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 56 | 51–62 |
+| Review and feedback | 46 | 33–59 |
 | Writing new content | 87 | 84–90 |
 | Diagrams and illustrations | 75 | 72–78 |
-| Presentations | 81 | 78–84 |
-| Study aids | 78 | 76–79 |
+| Presentations | 81 | 78–85 |
+| Study aids | 77 | 75–79 |
 | Narration cleanup | 93 | 88–98 |
 
-In general review it found, per document, 2.8 small fixes, 0.5 moderate changes and 0.3 substantial ones, and added 1.8 trivial and 0.5 wrong suggestions.
+In general review it found, per document, 3.3 small fixes, 1.3 moderate changes and 1.0 substantial ones, and added 0.3 trivial and 0.0 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-12-06, pack 0.5.0: 75
 
 [The model’s own page](https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

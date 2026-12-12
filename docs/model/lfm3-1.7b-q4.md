@@ -30,17 +30,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-11-11 on llama.cpp: **55** (95% range 52–58, band 5). DocBlocks could use 92% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **63** (95% range 60–65, band 6). DocBlocks could use 96% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 30 | 23–37 |
-| Writing new content | 68 | 64–71 |
-| Diagrams and illustrations | 70 | 62–76 |
-| Presentations | 76 | 71–79 |
-| Study aids | 57 | 54–61 |
-| Narration cleanup | 13 | 0–38 |
+| Review and feedback | 37 | 32–42 |
+| Writing new content | 78 | 73–83 |
+| Diagrams and illustrations | 70 | 64–75 |
+| Presentations | 73 | 69–78 |
+| Study aids | 67 | 64–70 |
+| Narration cleanup | 52 | 42–64 |
 
-In general review it found, per document, 3.0 small fixes, 0.3 moderate changes and 0.0 substantial ones, and added 4.0 trivial and 3.3 wrong suggestions.
+In general review it found, per document, 3.3 small fixes, 0.3 moderate changes and 0.3 substantial ones, and added 3.5 trivial and 1.8 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-11-11, pack 0.2.1: 55
 
 [The model’s own page](https://huggingface.co/LiquidAI/LFM3-1.7B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

@@ -1234,6 +1234,9 @@
     "whats-new-index": {
       "specHash": "8817c23860efa8f639a0979edd2baa07480812ecb1f1d97c7ed4aa113a36ab0d"
     },
+    "whats-new/1.26345": {
+      "specHash": "0327325593054ae48ce858127cb1d04218b5132182599cb6e5ad56057f22a224"
+    },
     "whats-new/1.26339": {
       "specHash": "3b1545c41000a877ed0268daee5aa8cc39139eddf94d9752c5a84e97deff2f5f"
     },
@@ -1374,6 +1377,12 @@
     },
     "model/deepseek-v4.1-flash-552b-q2": {
       "specHash": "7e12ae36a7afb3b41341ba3c09c974b9710aa5afac69122585904d8bced7c857"
+    },
+    "model/flint-1.1-40b-a2.5b-q4": {
+      "specHash": "d07933ecbe245dfdec90c6d3d47458cb092d4b996889f8348be3b61ea612c437"
+    },
+    "model/frognano-4b-2609-q4": {
+      "specHash": "db3097dbfded756960c946de1c54051e922c6bf81cabd26078727fd1586b6157"
     },
     "model/glm-5.2-754b-q2": {
       "specHash": "1e924cfae598d963fc2df8ffa6dd16da444c732ed51133901451f09786639b69"
@@ -1516,8 +1525,20 @@
     "model/qwen3.8-flash-next-iq3": {
       "specHash": "feaec80f64e127c118571dd522a643a594211677857b71ea81ee6f192a180410"
     },
+    "model/qwen4-35b-a3b-q2": {
+      "specHash": "f8f50d0f7be950300c0137dbc822746e61ecec1df96de37a25809204cf839a58"
+    },
+    "model/qwen4-35b-a3b-q3": {
+      "specHash": "96f1cf77a88d900e705cb9b5d791f7734151f47b12f187d52ec36bf092e9a7f0"
+    },
     "model/qwen4-35b-a3b-q4": {
       "specHash": "74aba9bd9aaea4979305e38831f1710d6e3156a9509249dfb25ee592f6ec1e2d"
+    },
+    "model/qwen4-35b-a3b-q8": {
+      "specHash": "5ab17307ed27e0c40596983edda0504134f891c415352590f4f85c29e4b80f93"
+    },
+    "model/ripple-65b-preview-q4": {
+      "specHash": "8156ab1aca328546f0f34938b175edbc72bbfbe1c0700dffe98b69ef01b0362e"
     },
     "model/spark-x2.6-4b-q4": {
       "specHash": "961f7da430eed16ba7382c4f92bf350b178d4b60c484deab195b55bee4694c6d"
@@ -1689,6 +1710,9 @@
     },
     "role-template/schrijfmaat": {
       "specHash": "2261127a9738654f1bbf17f41f01337fda6ea62c98e704c984cc5671d01e47c0"
+    },
+    "model-scorecard/2026-12-09-spark-qwen4-sizes": {
+      "specHash": "b203b085f5a9ad22c6ee0fac1c893a55bef6576bfa2a22cd0c628fb3bce67a1a"
     },
     "model-scorecard/2026-12-04-spark-native-0-1-66": {
       "specHash": "2351c95c0caf7cee65be21438b3725e9862749ea75d225fbd36eea6a6ded3c99"

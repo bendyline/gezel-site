@@ -81,17 +81,21 @@ Observed prefill summarizes partial chat-event rates within each trial. It is no
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-11-11 on llama.cpp: **79** (95% range 77–81, band 1). DocBlocks could use 100% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **81** (95% range 79–83, band 2). DocBlocks could use 99% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 70 | 65–74 |
-| Writing new content | 83 | 77–88 |
-| Diagrams and illustrations | 84 | 82–86 |
-| Presentations | 86 | 82–90 |
-| Study aids | 72 | 70–74 |
-| Narration cleanup | 88 | 84–93 |
+| Review and feedback | 72 | 67–77 |
+| Writing new content | 86 | 81–90 |
+| Diagrams and illustrations | 85 | 84–87 |
+| Presentations | 87 | 82–91 |
+| Study aids | 74 | 72–77 |
+| Narration cleanup | 91 | 86–96 |
 
-In general review it found, per document, 2.5 small fixes, 1.5 moderate changes and 0.5 substantial ones, and added 0.3 trivial and 0.0 wrong suggestions.
+In general review it found, per document, 3.0 small fixes, 1.5 moderate changes and 0.8 substantial ones, and added 0.0 trivial and 0.0 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-11-11, pack 0.2.1: 79
 
 [The model’s own page](https://huggingface.co/google/gemma-4-12B-it) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

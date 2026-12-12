@@ -36,17 +36,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **83** (95% range 82–85, band 1). DocBlocks could use 100% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **86** (95% range 84–87, band 1). DocBlocks could use 99% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 73 | 67–78 |
-| Writing new content | 91 | 89–93 |
+| Review and feedback | 83 | 78–87 |
+| Writing new content | 91 | 88–93 |
 | Diagrams and illustrations | 88 | 86–89 |
-| Presentations | 88 | 84–91 |
-| Study aids | 77 | 73–80 |
-| Narration cleanup | 90 | 85–95 |
+| Presentations | 89 | 87–92 |
+| Study aids | 76 | 73–79 |
+| Narration cleanup | 89 | 85–94 |
 
-In general review it found, per document, 3.0 small fixes, 1.5 moderate changes and 0.5 substantial ones, and added 0.0 trivial and 0.5 wrong suggestions.
+In general review it found, per document, 3.0 small fixes, 2.5 moderate changes and 2.0 substantial ones, and added 0.5 trivial and 0.5 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-12-06, pack 0.5.0: 83
 
 [The model’s own page](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

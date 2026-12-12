@@ -31,6 +31,68 @@ Sometimes a fix to Gezel changes what a model can do, such as a model that could
 
 ## Results
 
+**2026-12-09 · M5 Max · Apple M5 Max (integrated GPU) · 128 GB · llama-cpp · pack 0.5.1 · judged by claude-opus-5-5**
+
+| Band | Model | Size | Docbench | 95% range | Review | Writing | Pictures | Slides | Study | Narration | Usable |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | Inkling 2 Mini (26B-A3B, NVFP4) | 26B | **86** | 84–87 | 78 | 90 | 89 | 89 | 80 | 93 | 100% |
+| 1 | Qwen 3.8 Flash Next (180B-A6B, 4-bit) | 180B | **86** | 84–87 | 83 | 91 | 88 | 89 | 76 | 89 | 99% |
+| 1 | Qwen4 (35B-A3B, Q4) | 35B | **85** | 83–86 | 81 | 89 | 87 | 86 | 77 | 94 | 99% |
+| 1 | Qwen 3.8 (27B, Q4) | 27B | **84** | 83–85 | 79 | 88 | 87 | 88 | 77 | 92 | 100% |
+| 1 | Qwen 3.8 (27B, Q2) | 27B | **84** | 83–85 | 79 | 87 | 86 | 90 | 77 | 92 | 100% |
+| 2 | Qwen 3.6 (35B-A3B, Q4) | 35B | **82** | 80–84 | 75 | 89 | 84 | 87 | 74 | 91 | 99% |
+| 2 | Gemma 4 (12B, Q4) | 12B | **81** | 79–83 | 72 | 86 | 85 | 87 | 74 | 91 | 99% |
+| 2 | Ornith 1.5 (9B, Q4) | 9B | **79** | 77–81 | 68 | 87 | 81 | 88 | 75 | 84 | 99% |
+| 3 | Gemma 4 (E4B, Q4) | 8B | **78** | 76–79 | 63 | 86 | 83 | 87 | 71 | 88 | 100% |
+| 3 | Qwen 3.5 (9B, Q4) | 9B | **76** | 74–78 | 56 | 87 | 79 | 85 | 75 | 88 | 99% |
+| 4 | Granite 4.2 (8B, Q4) | 8B | **74** | 72–76 | 59 | 83 | 77 | 80 | 75 | 81 | 99% |
+| 4 | Qwen 3.5 (4B, Q4) | 4B | **74** | 72–76 | 55 | 87 | 74 | 84 | 70 | 87 | 99% |
+| 4 | MiniCPM5 (15B-A2.5B, Q4) | 15B | **73** | 69–76 | 46 | 87 | 75 | 81 | 77 | 93 | 93% |
+| 4 | GPT-OSS (20B, MoE, Q4) | 20B | **70** | 67–73 | 45 | 81 | 79 | 79 | 70 | 86 | 97% |
+| 4 | Spark-X2.6 (4B, Q4) | 4B | **69** | 66–72 | 42 | 84 | 74 | 81 | 71 | 87 | 92% |
+| 5 | Gemma 4 (E2B, Q4) | 2.3B | **68** | 66–70 | 44 | 78 | 78 | 82 | 68 | 79 | 99% |
+| 5 | Granite 4.2 (3B, Q4) | 3B | **67** | 65–69 | 44 | 79 | 73 | 77 | 67 | 83 | 99% |
+| 5 | LFM2.5 (2.6B, Q4) | 2.6B | **66** | 64–68 | 38 | 81 | 69 | 75 | 69 | 80 | 98% |
+| 6 | LFM3 (1.7B, Q4) | 1.7B | **63** | 60–65 | 37 | 78 | 70 | 73 | 67 | 52 | 96% |
+| 6 | MiniCPM5 (2B, Q4) | 2B | **63** | 60–65 | 26 | 79 | 74 | 74 | 67 | 83 | 91% |
+| 6 | Qwen 3.5 (2B, Q4) | 2B | **62** | 60–64 | 37 | 76 | 63 | 75 | 64 | 83 | 96% |
+| 7 | Llama 3.2 (3B, Q4) | 3B | **56** | 54–58 | 27 | 68 | 66 | 63 | 57 | 80 | 97% |
+| 8 | Qwen 3.5 (0.8B, Q4) | 0.8B | **47** | 45–50 | 18 | 60 | 47 | 70 | 50 | 76 | 91% |
+| 9 | MiniCPM5 (1B, Q4) | 1B | **41** | 38–43 | 7 | 58 | 44 | 68 | 38 | 66 | 78% |
+
+Suggestions per document in general review (moderate-quality drafts):
+
+| Model | Small fixes | Moderate | Substantial | Trivial | Wrong |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Inkling 2 Mini (26B-A3B, NVFP4) | 3.3 | 2.3 | 1.3 | 1.8 | 0.5 |
+| Qwen 3.8 Flash Next (180B-A6B, 4-bit) | 3.0 | 2.5 | 2.0 | 0.5 | 0.5 |
+| Qwen4 (35B-A3B, Q4) | 3.0 | 3.0 | 1.8 | 2.3 | 0.8 |
+| Qwen 3.8 (27B, Q4) | 2.8 | 1.8 | 0.8 | 0.0 | 0.8 |
+| Qwen 3.8 (27B, Q2) | 2.5 | 1.5 | 0.8 | 0.3 | 0.3 |
+| Qwen 3.6 (35B-A3B, Q4) | 3.3 | 1.8 | 0.0 | 0.0 | 0.5 |
+| Gemma 4 (12B, Q4) | 3.0 | 1.5 | 0.8 | 0.0 | 0.0 |
+| Ornith 1.5 (9B, Q4) | 3.3 | 1.0 | 0.5 | 0.8 | 0.5 |
+| Gemma 4 (E4B, Q4) | 2.5 | 1.3 | 0.0 | 0.3 | 0.3 |
+| Qwen 3.5 (9B, Q4) | 2.5 | 1.0 | 0.0 | 0.0 | 1.8 |
+| Granite 4.2 (8B, Q4) | 2.5 | 1.0 | 0.0 | 0.5 | 0.8 |
+| Qwen 3.5 (4B, Q4) | 2.5 | 0.0 | 0.5 | 0.0 | 1.0 |
+| MiniCPM5 (15B-A2.5B, Q4) | 3.3 | 1.3 | 1.0 | 0.3 | 0.0 |
+| GPT-OSS (20B, MoE, Q4) | 3.0 | 1.0 | 0.0 | 1.3 | 0.0 |
+| Spark-X2.6 (4B, Q4) | 2.3 | 1.0 | 0.3 | 0.0 | 0.3 |
+| Gemma 4 (E2B, Q4) | 1.0 | 1.3 | 0.0 | 2.0 | 1.3 |
+| Granite 4.2 (3B, Q4) | 2.0 | 0.3 | 0.0 | 0.0 | 0.0 |
+| LFM2.5 (2.6B, Q4) | 1.8 | 0.0 | 0.0 | 0.8 | 0.5 |
+| LFM3 (1.7B, Q4) | 3.3 | 0.3 | 0.3 | 3.5 | 1.8 |
+| MiniCPM5 (2B, Q4) | 2.0 | 0.3 | 0.3 | 0.0 | 1.7 |
+| Qwen 3.5 (2B, Q4) | 1.0 | 0.5 | 0.3 | 1.5 | 0.5 |
+| Llama 3.2 (3B, Q4) | 0.8 | 0.3 | 0.3 | 2.3 | 1.5 |
+| Qwen 3.5 (0.8B, Q4) | 0.3 | 0.0 | 0.0 | 0.8 | 1.5 |
+| MiniCPM5 (1B, Q4) | 0.0 | 0.0 | 0.0 | 0.3 | 2.3 |
+
+docbench 0.5.1 · public fixtures d56a21c9a580 · 32768-token launch context · judge claude-opus-5-5 (prompt v2) · prompts dated 2026-11-10
+
+### Earlier docbench round — 2026-12-06
+
 **2026-12-06 · M5 Max · Apple M5 Max (integrated GPU) · 128 GB · llama-cpp · pack 0.5.0 · judged by claude-opus-5-5**
 
 | Band | Model | Size | Docbench | 95% range | Review | Writing | Pictures | Slides | Study | Narration | Usable |
@@ -42,20 +104,6 @@ Sometimes a fix to Gezel changes what a model can do, such as a model that could
 | 3 | Gemma 4 (E4B, Q4) | 8B | **76** | 74–77 | 56 | 86 | 83 | 86 | 72 | 88 | 100% |
 | 3 | MiniCPM5 (15B-A2.5B, Q4) | 15B | **75** | 74–77 | 56 | 87 | 75 | 81 | 78 | 93 | 100% |
 | 4 | Spark-X2.6 (4B, Q4) | 4B | **66** | 64–68 | 31 | 84 | 73 | 81 | 71 | 87 | 94% |
-
-Suggestions per document in general review (moderate-quality drafts):
-
-| Model | Small fixes | Moderate | Substantial | Trivial | Wrong |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Inkling 2 Mini (26B-A3B, NVFP4) | 2.5 | 1.8 | 1.3 | 0.5 | 1.0 |
-| Qwen 3.8 Flash Next (180B-A6B, 4-bit) | 3.0 | 1.5 | 0.5 | 0.0 | 0.5 |
-| Qwen 3.8 (27B, Q4) | 2.8 | 2.0 | 0.0 | 0.5 | 0.0 |
-| Qwen4 (35B-A3B, Q4) | 3.0 | 2.0 | 0.0 | 1.0 | 0.0 |
-| Gemma 4 (E4B, Q4) | 2.5 | 0.8 | 0.0 | 1.3 | 0.3 |
-| MiniCPM5 (15B-A2.5B, Q4) | 2.8 | 0.5 | 0.3 | 1.8 | 0.5 |
-| Spark-X2.6 (4B, Q4) | 1.7 | 0.0 | 0.0 | 2.7 | 0.3 |
-
-docbench 0.5.0 · public fixtures d56a21c9a580 · 32768-token launch context · judge claude-opus-5-5 (prompt v2) · prompts dated 2026-11-10
 
 ### Earlier docbench round — 2026-11-11
 

@@ -31,9 +31,9 @@ Tools: `search`, `knowledge_nearby`, `search_memory`, `save_memory`, `list_memor
 
 ### Workspace File Reading
 
-Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata. Mirrors Node's `fs` reads plus content/glob search. Diagnose-only — pair with `workspace-fs-write` to actually mutate.
+Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata. Mirrors Node's `fs` reads plus content/glob search. Diagnose-only — pair with `workspace-fs-write` to actually mutate.
 
-Tools: `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue`
+Tools: `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue`
 
 ### Code Intelligence
 
@@ -175,9 +175,9 @@ Tools: `transcribe_audio`, `synthesize_speech`
 
 ### Code Execution
 
-Run Node scripts, npm install, run package scripts, invoke npx. Sandboxed to the project workspace.
+Run Node scripts, npm install, run package scripts, invoke npx. Sandboxed to the project workspace. Where the security settings let gezels run commands as you (Unrestricted), also run shell commands (`run_command`, with `read_command_output` and `stop_command` for those left running).
 
-Tools: `run_nodejs_script`, `derive_file`, `npm_install`, `run_npx`, `run_installed_script`, `run_package_script`, `list_packages`, `list_package_scripts`, `list_scripts`, `get_script_run`
+Tools: `run_command`, `read_command_output`, `stop_command`, `run_nodejs_script`, `derive_file`, `npm_install`, `run_npx`, `run_installed_script`, `run_package_script`, `list_packages`, `list_package_scripts`, `list_scripts`, `get_script_run`
 
 ### Browser Automation
 

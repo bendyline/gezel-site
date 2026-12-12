@@ -30,17 +30,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **66** (95% range 64–68, band 4). DocBlocks could use 94% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **69** (95% range 66–72, band 4). DocBlocks could use 92% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 31 | 24–38 |
+| Review and feedback | 42 | 30–53 |
 | Writing new content | 84 | 81–87 |
-| Diagrams and illustrations | 73 | 68–77 |
-| Presentations | 81 | 78–83 |
+| Diagrams and illustrations | 74 | 72–77 |
+| Presentations | 81 | 78–84 |
 | Study aids | 71 | 68–73 |
-| Narration cleanup | 87 | 81–92 |
+| Narration cleanup | 87 | 80–93 |
 
-In general review it found, per document, 1.7 small fixes, 0.0 moderate changes and 0.0 substantial ones, and added 2.7 trivial and 0.3 wrong suggestions.
+In general review it found, per document, 2.3 small fixes, 1.0 moderate changes and 0.3 substantial ones, and added 0.0 trivial and 0.3 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-12-06, pack 0.5.0: 66
 
 [The model’s own page](https://huggingface.co/XHToken/Spark-X2.6-4B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

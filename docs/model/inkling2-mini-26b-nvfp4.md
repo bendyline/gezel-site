@@ -34,17 +34,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **85** (95% range 84–87, band 1). DocBlocks could use 100% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **86** (95% range 84–87, band 1). DocBlocks could use 100% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 78 | 73–83 |
+| Review and feedback | 78 | 73–82 |
 | Writing new content | 90 | 88–92 |
-| Diagrams and illustrations | 89 | 87–91 |
-| Presentations | 88 | 85–92 |
-| Study aids | 78 | 75–82 |
+| Diagrams and illustrations | 89 | 88–91 |
+| Presentations | 89 | 86–92 |
+| Study aids | 80 | 78–83 |
 | Narration cleanup | 93 | 91–96 |
 
-In general review it found, per document, 2.5 small fixes, 1.8 moderate changes and 1.3 substantial ones, and added 0.5 trivial and 1.0 wrong suggestions.
+In general review it found, per document, 3.3 small fixes, 2.3 moderate changes and 1.3 substantial ones, and added 1.8 trivial and 0.5 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-12-06, pack 0.5.0: 85
 
 [The model’s own page](https://huggingface.co/thinkingmachines/Inkling-2-Mini) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

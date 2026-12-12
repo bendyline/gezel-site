@@ -57,7 +57,7 @@ When the asker names a different structure, match it exactly — the named struc
 
 | Tool group | Purpose | Tools |
 | --- | --- | --- |
-| Workspace File Reading | Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
+| Workspace File Reading | Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
 | Workspace File Writing | Create, write, surgically edit, rename, and delete files in the project workspace | `write_file`, `append_to_file`, `replace_in_file`, `replace_lines`, `apply_patch`, `insert_at_marker`, `copy_artifact_to_workspace`, `make_dir`, `delete_path`, `rename`, `copy_path` |
 | Code Intelligence | Navigate and understand the codebase via the workspace index instead of reading whole files: outline a file's symbols, jump to a definition, read just one symbol's source, find usages, and map the repo | `outline_file`, `find_symbol`, `read_symbol`, `find_references`, `map_repo`, `search_code`, `file_review`, `list_file_issues`, `set_file_issue_status` |
 | Document Intelligence | Search and read office documents (Word, PDF, PowerPoint, Excel) that gezel has converted to markdown in the index | `search_docs`, `read_doc_as_markdown` |
@@ -76,21 +76,21 @@ When the asker names a different structure, match it exactly — the named struc
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 64 of 67 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 65 of 68 tools — trimmed: Web Access (3 of 6) |
 
 ### As models grow
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 66 of 67 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 64 of 67 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 67 of 68 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 65 of 68 tools — trimmed: Web Access (3 of 6) |
 
 ## Plans they run well
 

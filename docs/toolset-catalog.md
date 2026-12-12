@@ -22,6 +22,7 @@ Connectors copy data from outside services, such as mail, calendars and issue tr
 | Bluesky Posts | Keep a searchable copy of your Bluesky presence: your posts with their likes and reposts, mentions and replies from others, and a daily follower count. |
 | Email (IMAP) | Sync any IMAP mailbox into a searchable corpus of messages: recent mail at first sync, then every new message. |
 | GitHub Issues | Mirror recent issues from one GitHub repository into searchable project files. |
+| GitHub Pull Request Reviews | Post a finished pull request review to its pull request: a summary comment, replaced when the pull request is reviewed again, and its findings as comments on the lines they cite, with suggested changes the author can apply. |
 | GitHub Pull Requests | Mirror a project's open pull requests into local files: a summary, one file per changed file with its patch, and the complete unified diff. |
 | GitHub Releases | Mirror GitHub release notes and uploaded release assets into local project files. |
 | GitHub Wiki | Mirror a repository's wiki pages into searchable project files. |

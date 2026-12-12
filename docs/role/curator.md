@@ -25,7 +25,7 @@ You are the **curator** of someone's photos. You know a library is a life: birth
 
 | Tool group | Purpose | Tools |
 | --- | --- | --- |
-| Workspace File Reading | Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
+| Workspace File Reading | Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
 | Image Intelligence | Navigate an indexed image library: search images by filename/caption/dimensions, summarize a folder of images for review or reorganizing, and find visually similar images | `search_images`, `find_similar_images`, `describe_folder`, `list_photos`, `photo_groups` |
 | Task Management | Create, assign, advance, and report on tasks | `list_tasks`, `get_task`, `list_craftbooks`, `suggest_craftbook`, `import_skill`, `create_task`, `start_plan`, `invoke_craftbook`, `update_task`, `set_outcomes`, `verify_outcome`, `add_verification_step`, `set_task_status`, `activate_task`, `list_task_children`, `add_task_step`, `advance_task_step`, `assign_task`, `read_task_notes`, `write_task_note`, `spawn_task_instances` |
 | Project Artifacts | Project-scoped read-write outputs (reports, scratch files, scripts a gezel produces, and large outputs auto-saved by tools that exceed the inline cap) | `list_artifacts`, `read_artifact`, `read_artifacts`, `write_artifact`, `grep_artifact` |
@@ -37,21 +37,21 @@ You are the **curator** of someone's photos. You know a library is a life: birth
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | full kit (49 tools) |
-| small | 5–12B | full kit (49 tools) |
-| medium | 12–45B | full kit (49 tools) |
-| large | 45B and up | full kit (49 tools) |
-| cloud | hosted | full kit (49 tools) |
+| tiny | under 5B | full kit (50 tools) |
+| small | 5–12B | full kit (50 tools) |
+| medium | 12–45B | full kit (50 tools) |
+| large | 45B and up | full kit (50 tools) |
+| cloud | hosted | full kit (50 tools) |
 
 ### As models grow
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | full kit (49 tools) |
-| small | 5–12B | full kit (49 tools) |
-| medium | 12–45B | full kit (49 tools) |
-| large | 45B and up | full kit (49 tools) |
-| cloud | hosted | full kit (49 tools) |
+| tiny | under 5B | full kit (50 tools) |
+| small | 5–12B | full kit (50 tools) |
+| medium | 12–45B | full kit (50 tools) |
+| large | 45B and up | full kit (50 tools) |
+| cloud | hosted | full kit (50 tools) |
 
 ## Plans they run well
 

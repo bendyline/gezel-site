@@ -27,21 +27,22 @@ gezel bench --model gpt-oss-20b-q4
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) focused re-run of 2026-11-12 on llama.cpp: **67** (95% range 64–69, band 3). DocBlocks could use 97% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **70** (95% range 67–73, band 4). DocBlocks could use 97% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 40 | 35–46 |
-| Writing new content | 83 | 79–86 |
-| Diagrams and illustrations | 73 | 63–81 |
-| Presentations | 79 | 72–84 |
-| Study aids | 67 | 64–71 |
-| Narration cleanup | 75 | 73–77 |
+| Review and feedback | 45 | 35–53 |
+| Writing new content | 81 | 78–85 |
+| Diagrams and illustrations | 79 | 73–84 |
+| Presentations | 79 | 74–84 |
+| Study aids | 70 | 66–74 |
+| Narration cleanup | 86 | 80–91 |
 
-In general review it found, per document, 2.8 small fixes, 0.5 moderate changes and 0.3 substantial ones, and added 3.3 trivial and 1.3 wrong suggestions.
+In general review it found, per document, 3.0 small fixes, 1.0 moderate changes and 0.0 substantial ones, and added 1.3 trivial and 0.0 wrong suggestions.
 
 Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
 
+- 2026-11-12, pack 0.2.2: 67
 - 2026-11-11, pack 0.2.1: 58
 
 [The model’s own page](https://ollama.com/library/gpt-oss) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

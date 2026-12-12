@@ -118,21 +118,22 @@ Observed prefill summarizes partial chat-event rates within each trial. It is no
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **82** (95% range 81–83, band 2). DocBlocks could use 100% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **84** (95% range 83–85, band 1). DocBlocks could use 100% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 71 | 67–75 |
-| Writing new content | 88 | 85–90 |
+| Review and feedback | 79 | 76–82 |
+| Writing new content | 88 | 85–91 |
 | Diagrams and illustrations | 87 | 84–89 |
-| Presentations | 89 | 86–92 |
-| Study aids | 76 | 74–78 |
+| Presentations | 88 | 85–91 |
+| Study aids | 77 | 75–79 |
 | Narration cleanup | 92 | 90–95 |
 
-In general review it found, per document, 2.8 small fixes, 2.0 moderate changes and 0.0 substantial ones, and added 0.5 trivial and 0.0 wrong suggestions.
+In general review it found, per document, 2.8 small fixes, 1.8 moderate changes and 0.8 substantial ones, and added 0.0 trivial and 0.8 wrong suggestions.
 
 Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
 
+- 2026-12-06, pack 0.5.0: 82
 - 2026-11-11, pack 0.2.1: 81
 
 [The model’s own page](https://huggingface.co/Qwen/Qwen3.8-27B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

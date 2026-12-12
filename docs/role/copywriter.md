@@ -28,7 +28,7 @@ You are a **Copywriter**. You write for a specific reader and a specific job —
 
 | Tool group | Purpose | Tools |
 | --- | --- | --- |
-| Workspace File Reading | Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
+| Workspace File Reading | Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
 | Workspace File Writing | Create, write, surgically edit, rename, and delete files in the project workspace | `write_file`, `append_to_file`, `replace_in_file`, `replace_lines`, `apply_patch`, `insert_at_marker`, `copy_artifact_to_workspace`, `make_dir`, `delete_path`, `rename`, `copy_path` |
 | Shared document library | Cross-project shared library — mission docs, guidelines, and any markdown the user wants every gezel to be able to find | `list_documents`, `read_document`, `write_document`, `delete_document`, `search_documents` |
 | Document Intelligence | Search and read office documents (Word, PDF, PowerPoint, Excel) that gezel has converted to markdown in the index | `search_docs`, `read_doc_as_markdown` |
@@ -43,21 +43,21 @@ You are a **Copywriter**. You write for a specific reader and a specific job —
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 65 of 68 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 66 of 69 tools — trimmed: Web Access (3 of 6) |
 
 ### As models grow
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 67 of 68 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 65 of 68 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 68 of 69 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 66 of 69 tools — trimmed: Web Access (3 of 6) |
 
 ## Plans they run well
 

@@ -30,17 +30,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-11-11 on llama.cpp: **66** (95% range 63–68, band 4). DocBlocks could use 96% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **74** (95% range 72–76, band 4). DocBlocks could use 99% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 38 | 30–45 |
-| Writing new content | 82 | 79–86 |
-| Diagrams and illustrations | 69 | 62–75 |
-| Presentations | 82 | 78–87 |
-| Study aids | 67 | 64–71 |
-| Narration cleanup | 76 | 73–79 |
+| Review and feedback | 59 | 55–62 |
+| Writing new content | 83 | 79–86 |
+| Diagrams and illustrations | 77 | 72–80 |
+| Presentations | 80 | 76–84 |
+| Study aids | 75 | 72–77 |
+| Narration cleanup | 81 | 77–86 |
 
-In general review it found, per document, 2.7 small fixes, 1.3 moderate changes and 0.0 substantial ones, and added 1.3 trivial and 0.0 wrong suggestions.
+In general review it found, per document, 2.5 small fixes, 1.0 moderate changes and 0.0 substantial ones, and added 0.5 trivial and 0.8 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-11-11, pack 0.2.1: 66
 
 [The model’s own page](https://huggingface.co/ibm-granite/granite-4.2-8b) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

@@ -65,7 +65,7 @@ Recommendation: address the gaps above before closing. Specifically: <one-line l
 
 | Tool group | Purpose | Tools |
 | --- | --- | --- |
-| Workspace File Reading | Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
+| Workspace File Reading | Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
 | Workspace File Writing | Create, write, surgically edit, rename, and delete files in the project workspace | `write_file`, `append_to_file`, `replace_in_file`, `replace_lines`, `apply_patch`, `insert_at_marker`, `copy_artifact_to_workspace`, `make_dir`, `delete_path`, `rename`, `copy_path` |
 | Code Intelligence | Navigate and understand the codebase via the workspace index instead of reading whole files: outline a file's symbols, jump to a definition, read just one symbol's source, find usages, and map the repo | `outline_file`, `find_symbol`, `read_symbol`, `find_references`, `map_repo`, `search_code`, `file_review`, `list_file_issues`, `set_file_issue_status` |
 | Security Intelligence | Static security analysis pushed into the index and reused as tools: run a whole-repo scan (dependency inventory + opportunistic semgrep/osv-scanner/gitleaks), get a posture overview with candidate systemic themes, list findings by severity/category, map the attack surface (entry points, routes, auth boundaries, secret touchpoints), inventory dependencies with advisories, and trace import-graph reachability for source→sink flows | `security_scan`, `security_overview`, `scan_findings`, `map_attack_surface`, `list_dependencies`, `trace_taint` |
@@ -85,21 +85,21 @@ Recommendation: address the gaps above before closing. Specifically: <one-line l
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 96 of 99 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 97 of 100 tools — trimmed: Web Access (3 of 6) |
 
 ### As models grow
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 98 of 99 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 96 of 99 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 99 of 100 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 97 of 100 tools — trimmed: Web Access (3 of 6) |
 
 ## Plans they run well
 

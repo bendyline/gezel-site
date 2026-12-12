@@ -38,7 +38,7 @@ When `generate_image` runs, it drops a copy of the PNG into `workspace/assets/ge
 
 | Tool group | Purpose | Tools |
 | --- | --- | --- |
-| Workspace File Reading | Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
+| Workspace File Reading | Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
 | Workspace File Writing | Create, write, surgically edit, rename, and delete files in the project workspace | `write_file`, `append_to_file`, `replace_in_file`, `replace_lines`, `apply_patch`, `insert_at_marker`, `copy_artifact_to_workspace`, `make_dir`, `delete_path`, `rename`, `copy_path` |
 | Image Tools | Render charts/diagrams, read and describe existing images, and generate new images via the configured image model | `render_image`, `read_image_as_base64`, `generate_image`, `describe_image`, `read_image_metadata` |
 | Image Intelligence | Navigate an indexed image library: search images by filename/caption/dimensions, summarize a folder of images for review or reorganizing, and find visually similar images | `search_images`, `find_similar_images`, `describe_folder`, `list_photos`, `photo_groups` |
@@ -54,21 +54,21 @@ When `generate_image` runs, it drops a copy of the PNG into `workspace/assets/ge
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 73 of 76 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 74 of 76 tools — trimmed: Web Access (3 of 6) |
 
 ### As models grow
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| small | 5–12B | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| medium | 12–45B | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| large | 45B and up | 75 of 76 tools — trimmed: Web Access (5 of 6) |
-| cloud | hosted | 73 of 76 tools — trimmed: Web Access (3 of 6) |
+| tiny | under 5B | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| small | 5–12B | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| medium | 12–45B | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| large | 45B and up | 76 of 76 tools — trimmed: Web Access (5 of 6) |
+| cloud | hosted | 74 of 76 tools — trimmed: Web Access (3 of 6) |
 
 ## Plans they run well
 

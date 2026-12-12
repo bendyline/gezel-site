@@ -132,9 +132,11 @@
 <p>Not measured yet. No <a href="../../model-scorecard/">scorecard</a> round has run this model or another build of it, which is not a verdict either way. <a href="../../how-we-test-models/">How we test models</a> explains what a round measures, and you can run the same tests on your own machine:</p>
 <pre class="squisq-code-block"><code class="language-sh">gezel bench --model llama3.2-3b-q4</code></pre>
 <h2 id="docbench">Docbench</h2>
-<p>How well this build does DocBlocks’ document work, judged from 0 to 100 in the <a href="../../docbench/">docbench</a> round of 2026-11-11 on llama.cpp: <strong>54</strong> (95% range 51–56, band 6). DocBlocks could use 94% of its answers.</p>
-<div class="hb-table-scroll"><table><thead><tr><th>Group</th><th>Score</th><th>95% range</th></tr></thead><tbody><tr><td>Review and feedback</td><td>32</td><td>28–37</td></tr><tr><td>Writing new content</td><td>66</td><td>62–71</td></tr><tr><td>Diagrams and illustrations</td><td>56</td><td>48–63</td></tr><tr><td>Presentations</td><td>64</td><td>57–70</td></tr><tr><td>Study aids</td><td>53</td><td>48–57</td></tr><tr><td>Narration cleanup</td><td>68</td><td>64–72</td></tr></tbody></table></div>
-<p>In general review it found, per document, 0.8 small fixes, 1.0 moderate changes and 0.3 substantial ones, and added 1.5 trivial and 1.0 wrong suggestions.</p>
+<p>How well this build does DocBlocks’ document work, judged from 0 to 100 in the <a href="../../docbench/">docbench</a> round of 2026-12-09 on llama.cpp: <strong>56</strong> (95% range 54–58, band 7). DocBlocks could use 97% of its answers.</p>
+<div class="hb-table-scroll"><table><thead><tr><th>Group</th><th>Score</th><th>95% range</th></tr></thead><tbody><tr><td>Review and feedback</td><td>27</td><td>23–32</td></tr><tr><td>Writing new content</td><td>68</td><td>64–72</td></tr><tr><td>Diagrams and illustrations</td><td>66</td><td>60–71</td></tr><tr><td>Presentations</td><td>63</td><td>56–69</td></tr><tr><td>Study aids</td><td>57</td><td>55–59</td></tr><tr><td>Narration cleanup</td><td>80</td><td>77–84</td></tr></tbody></table></div>
+<p>In general review it found, per document, 0.8 small fixes, 0.3 moderate changes and 0.3 substantial ones, and added 2.3 trivial and 1.5 wrong suggestions.</p>
+<p>Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:</p>
+<ul><li><p>2026-11-11, pack 0.2.1: 54</p></li></ul>
 <p><a href="https://ollama.com/library/llama3.2">The model’s own page</a> · <a href="../../model-catalog/">Every model</a> · <a href="../../model-scorecard/">Model scorecard</a></p>
 </article>
 <p class="hb-watch"><a href="watch.html">Watch this article as a slideshow</a> · <a href="../llama3.2-3b-q4.md">Read it as markdown, for AI agents</a></p>

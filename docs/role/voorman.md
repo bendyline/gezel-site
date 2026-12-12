@@ -59,28 +59,28 @@ For multi-file projects, read enough to diagnose, then hand the fix to a Develop
 | Memory | Search indexed project knowledge through one unified surface, plus persistent notes a gezel can recall and write back | `search`, `knowledge_nearby`, `search_memory`, `save_memory`, `list_memories` |
 | User Interaction | Pose a structured question mid-turn — to the user (`ask_user_question`), to a specific gezel (`ask_gezel`), or to a role-shaped specialist (`ask_specialist`) — instead of guessing | `ask_user_question`, `ask_gezel`, `ask_specialist` |
 | Audit & History | Search the install-wide audit log of who did what and when, plus past chat transcripts | `search_history`, `search_sessions` |
-| Workspace File Reading | Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
+| Workspace File Reading | Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata | `list_dir`, `read_file`, `read_files`, `read_image_as_base64`, `stat`, `validate`, `grep_files`, `find_files`, `diff_files`, `get_file_issue` |
 | Help | Consult gezel's built-in documentation for meta questions about gezel itself — roles, craftbooks, projects, memory, models, setup | `how_do_i` |
 
 ### On this device
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 77 of 85 tools — trimmed: Team & Project Management (12 of 20) |
-| small | 5–12B | full kit (85 tools) |
-| medium | 12–45B | full kit (85 tools) |
-| large | 45B and up | full kit (85 tools) |
-| cloud | hosted | full kit (85 tools) |
+| tiny | under 5B | 78 of 86 tools — trimmed: Team & Project Management (12 of 20) |
+| small | 5–12B | full kit (86 tools) |
+| medium | 12–45B | full kit (86 tools) |
+| large | 45B and up | full kit (86 tools) |
+| cloud | hosted | full kit (86 tools) |
 
 ### As models grow
 
 | Tier | Model size | Tool surface for this role |
 | --- | --- | --- |
-| tiny | under 5B | 77 of 85 tools — trimmed: Team & Project Management (12 of 20) |
-| small | 5–12B | full kit (85 tools) |
-| medium | 12–45B | full kit (85 tools) |
-| large | 45B and up | full kit (85 tools) |
-| cloud | hosted | full kit (85 tools) |
+| tiny | under 5B | 78 of 86 tools — trimmed: Team & Project Management (12 of 20) |
+| small | 5–12B | full kit (86 tools) |
+| medium | 12–45B | full kit (86 tools) |
+| large | 45B and up | full kit (86 tools) |
+| cloud | hosted | full kit (86 tools) |
 
 ## Plans they run well
 

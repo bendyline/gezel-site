@@ -113,6 +113,15 @@
 <h3 id="what-needs-what">What needs what</h3>
 <ul><li><p><strong>Sounds, spoken alerts and notifications</strong> work at every security level.</p></li><li><p><strong>Phone alerts</strong> use the phone channel from Settings.</p></li><li><p><strong>Email</strong> needs a mail account connected to the project and the <strong>Free</strong> security level. A lookout only ever emails the addresses you typed on it.</p></li><li><p><strong>Asking someone on the crew</strong> and <strong>running a plan</strong> need Gezel to be set to run tasks. If whoever follows up runs on a cloud model, they can't see the pictures unless you turn on <strong>Let cloud AI see these pictures</strong> for that camera; otherwise the action is held and the list says so.</p></li></ul>
 <p>Gezel can <strong>propose</strong> a lookout, but it stays off until you approve it. It can never turn on, change, or widen a lookout on its own.</p>
+<h3 id="a-lookout-on-pull-requests">A lookout on pull requests</h3>
+<p>A project that mirrors a GitHub repository's pull requests (add <strong>GitHub Pull Requests</strong> under Connections) can keep a lookout on them too:</p>
+<ul><li><p><strong>When</strong> the pull requests <strong>have</strong> a new pull request, new commits on one, or either. A draft waits until it is ready for review, unless you tick <strong>Drafts too</strong>.</p></li><li><p><strong>Then</strong> the same choices as for a camera. <strong>Run a plan</strong> with <em>Pull Request Review</em> reviews each one. The plan is told which pull request, and the review stays on this computer.</p></li></ul>
+<p>Gezel checks every few minutes. A lookout starts from the pull requests that are open when you add it, so it never works through the old ones. It runs one plan at a time. Commits pushed while a review is running are reviewed afterwards, once, at the newest commit. Anything the day's limits hold back is picked up the next day.</p>
+<p>All lookouts together may start AI work 10 times a day. On a computer set aside to review pull requests, raise that under <strong>Settings → General → Lookouts</strong>, and raise the lookout's own limit under <strong>Name and limits</strong>.</p>
+<p>A pull request's title, description, comments and code are written by other people. Gezel treats them as material to review: nothing written in one can change what a lookout does.</p>
+<p>The review reads the pull request's own code, checked out on this computer just for that run, not whatever branch your copy of the project is on. Nothing in that run can change your files.</p>
+<p>To have finished reviews posted to the pull request, add <strong>GitHub Pull Request Reviews</strong> under Connections. Each review waits for your approval until you turn on <strong>Post reviews without asking first</strong>. Even then, a pull request from a fork by someone without write access waits for you, unless you also turn on <strong>Also post on pull requests from outside contributors without asking</strong>. A review is a summary comment, replaced when the pull request is reviewed again, plus each finding as a comment on the line it's about. When a fix is a small change to those lines, the comment carries it as a suggestion the author can apply with one click. A finding already posted isn't posted again. Gezel never approves or blocks a merge, and never pushes changes to anyone's branch.</p>
+<p>Reviews are posted as the GitHub account this computer is signed in to. On a computer set aside for reviews, sign in to the GitHub CLI as an account made for it, so reviews are not posted in your name.</p>
 <h2 id="privacy">Privacy</h2>
 <ul><li><p>Pictures, motion detection and the vision model all run on this computer.</p></li><li><p>A camera's pictures are shown only to models that run on this computer. A cloud model gets a description made here, unless you allow cloud AI for that camera.</p></li><li><p>What the vision model writes is treated as untrusted: a sign held up to the camera can't send an email or start work, because lookouts act only on yes-or-no answers and your own instructions.</p></li><li><p>Removing a camera deletes the pictures it saved. The moments it recorded stay in the project until you delete them.</p></li></ul>
 </article>
@@ -126,6 +135,7 @@
 <li class="hb-h2"><a href="#what-it-keeps">What it keeps</a></li>
 <li class="hb-h2"><a href="#lookouts">Lookouts</a></li>
 <li class="hb-h3"><a href="#what-needs-what">What needs what</a></li>
+<li class="hb-h3"><a href="#a-lookout-on-pull-requests">A lookout on pull requests</a></li>
 <li class="hb-h2"><a href="#privacy">Privacy</a></li>
 </ul>
 </nav>

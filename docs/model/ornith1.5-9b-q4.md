@@ -42,17 +42,21 @@ A partial round reran only some of a set’s tasks, usually to check a fix. It i
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-11-11 on llama.cpp: **73** (95% range 71–75, band 2). DocBlocks could use 96% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **79** (95% range 77–81, band 2). DocBlocks could use 99% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 50 | 44–57 |
-| Writing new content | 87 | 84–89 |
-| Diagrams and illustrations | 78 | 72–83 |
-| Presentations | 86 | 81–90 |
-| Study aids | 73 | 71–75 |
-| Narration cleanup | 77 | 74–80 |
+| Review and feedback | 68 | 62–73 |
+| Writing new content | 87 | 83–90 |
+| Diagrams and illustrations | 81 | 77–84 |
+| Presentations | 88 | 86–91 |
+| Study aids | 75 | 73–77 |
+| Narration cleanup | 84 | 78–89 |
 
-In general review it found, per document, 2.5 small fixes, 0.8 moderate changes and 0.3 substantial ones, and added 2.0 trivial and 1.0 wrong suggestions.
+In general review it found, per document, 3.3 small fixes, 1.0 moderate changes and 0.5 substantial ones, and added 0.8 trivial and 0.5 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-11-11, pack 0.2.1: 73
 
 [The model’s own page](https://huggingface.co/ornith-ai/Ornith-1.5-9B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

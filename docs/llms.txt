@@ -432,6 +432,7 @@ To build a Gezel app, read [Build a Gezel app: the complete guide](https://gezel
 ## What's New
 
 - [What's new](https://gezel.com/docs/whats-new-index.md): Every gezel release, in plain language — what changed and what it means for you.
+- [1.26345 — 11 December 2026](https://gezel.com/docs/whats-new/1.26345.md): A Connected security level for the web without a terminal, your own model servers, gezels that use a signed-in website with your approval, pull request lookouts, and lower memory use.
 - [1.26339 — 5 December 2026](https://gezel.com/docs/whats-new/1.26339.md): Long threads that keep every message, gezels that remember more of what you tell them, a faster Mac engine that needs macOS 15, the Overview inside Views, and Qwen4.
 - [1.26335 — 1 December 2026](https://gezel.com/docs/whats-new/1.26335.md): Google data kept on this computer until you allow cloud AI, tasks that stay on your Default model, Recent work on Home, and two new models.
 - [1.26326 — 22 November 2026](https://gezel.com/docs/whats-new/1.26326.md): Projects that follow web pages, links Gezel saves and reads, pages that use 3D and chart libraries offline, calendars without a developer app, and tighter agent shells.

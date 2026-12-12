@@ -43,21 +43,22 @@ A partial round reran only some of a set’s tasks, usually to check a fix. It i
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-06 on llama.cpp: **76** (95% range 74–77, band 3). DocBlocks could use 100% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **78** (95% range 76–79, band 3). DocBlocks could use 100% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 56 | 51–60 |
+| Review and feedback | 63 | 58–67 |
 | Writing new content | 86 | 83–89 |
 | Diagrams and illustrations | 83 | 80–85 |
-| Presentations | 86 | 83–89 |
-| Study aids | 72 | 69–74 |
+| Presentations | 87 | 85–90 |
+| Study aids | 71 | 69–74 |
 | Narration cleanup | 88 | 82–94 |
 
-In general review it found, per document, 2.5 small fixes, 0.8 moderate changes and 0.0 substantial ones, and added 1.3 trivial and 0.3 wrong suggestions.
+In general review it found, per document, 2.5 small fixes, 1.3 moderate changes and 0.0 substantial ones, and added 0.3 trivial and 0.3 wrong suggestions.
 
 Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
 
+- 2026-12-06, pack 0.5.0: 76
 - 2026-11-11, pack 0.2.1: 73
 
 [The model’s own page](https://huggingface.co/google/gemma-4-E4B-it) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

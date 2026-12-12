@@ -30,17 +30,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-11-11 on llama.cpp: **37** (95% range 35–40, band 8). DocBlocks could use 85% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **41** (95% range 38–43, band 9). DocBlocks could use 78% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 14 | 12–17 |
-| Writing new content | 54 | 49–59 |
-| Diagrams and illustrations | 32 | 23–42 |
-| Presentations | 63 | 55–70 |
-| Study aids | 34 | 30–38 |
-| Narration cleanup | 48 | 37–56 |
+| Review and feedback | 7 | 3–10 |
+| Writing new content | 58 | 54–62 |
+| Diagrams and illustrations | 44 | 37–51 |
+| Presentations | 68 | 61–74 |
+| Study aids | 38 | 30–46 |
+| Narration cleanup | 66 | 54–75 |
 
-In general review it found, per document, 0.0 small fixes, 0.0 moderate changes and 0.3 substantial ones, and added 3.3 trivial and 1.0 wrong suggestions.
+In general review it found, per document, 0.0 small fixes, 0.0 moderate changes and 0.0 substantial ones, and added 0.3 trivial and 2.3 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-11-11, pack 0.2.1: 37
 
 [The model’s own page](https://huggingface.co/openbmb/MiniCPM5-1B) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)

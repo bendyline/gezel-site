@@ -140,8 +140,8 @@
 <p>Search indexed project knowledge through one unified surface, plus persistent notes a gezel can recall and write back. The generic search spans workspace content, artifacts, project/gezel memory, and shared documents.</p>
 <p>Tools: <code>search</code>, <code>knowledge_nearby</code>, <code>search_memory</code>, <code>save_memory</code>, <code>list_memories</code></p>
 <h3 id="workspace-file-reading">Workspace File Reading</h3>
-<p>Read, list, search, and diff files in the project workspace, and retrieve a referenced tracked issue's durable metadata. Mirrors Node's <code>fs</code> reads plus content/glob search. Diagnose-only — pair with <code>workspace-fs-write</code> to actually mutate.</p>
-<p>Tools: <code>list_dir</code>, <code>read_file</code>, <code>read_files</code>, <code>stat</code>, <code>validate</code>, <code>grep_files</code>, <code>find_files</code>, <code>diff_files</code>, <code>get_file_issue</code></p>
+<p>Read, list, search, and diff files in the project workspace, look at its pictures, and retrieve a referenced tracked issue's durable metadata. Mirrors Node's <code>fs</code> reads plus content/glob search. Diagnose-only — pair with <code>workspace-fs-write</code> to actually mutate.</p>
+<p>Tools: <code>list_dir</code>, <code>read_file</code>, <code>read_files</code>, <code>read_image_as_base64</code>, <code>stat</code>, <code>validate</code>, <code>grep_files</code>, <code>find_files</code>, <code>diff_files</code>, <code>get_file_issue</code></p>
 <h3 id="code-intelligence">Code Intelligence</h3>
 <p>Navigate and understand the codebase via the workspace index instead of reading whole files: outline a file's symbols, jump to a definition, read just one symbol's source, find usages, and map the repo. Every result carries line ranges so the model reads only the span it needs — a big context saver for small/medium local models.</p>
 <p>Tools: <code>outline_file</code>, <code>find_symbol</code>, <code>read_symbol</code>, <code>find_references</code>, <code>map_repo</code>, <code>search_code</code>, <code>file_review</code>, <code>list_file_issues</code>, <code>set_file_issue_status</code></p>
@@ -212,8 +212,8 @@
 <p>Speech-to-text (<code>transcribe_audio</code>) and text-to-speech (<code>synthesize_speech</code>). Heavy — only useful for gezels that do voice work.</p>
 <p>Tools: <code>transcribe_audio</code>, <code>synthesize_speech</code></p>
 <h3 id="code-execution">Code Execution</h3>
-<p>Run Node scripts, npm install, run package scripts, invoke npx. Sandboxed to the project workspace.</p>
-<p>Tools: <code>run_nodejs_script</code>, <code>derive_file</code>, <code>npm_install</code>, <code>run_npx</code>, <code>run_installed_script</code>, <code>run_package_script</code>, <code>list_packages</code>, <code>list_package_scripts</code>, <code>list_scripts</code>, <code>get_script_run</code></p>
+<p>Run Node scripts, npm install, run package scripts, invoke npx. Sandboxed to the project workspace. Where the security settings let gezels run commands as you (Unrestricted), also run shell commands (<code>run_command</code>, with <code>read_command_output</code> and <code>stop_command</code> for those left running).</p>
+<p>Tools: <code>run_command</code>, <code>read_command_output</code>, <code>stop_command</code>, <code>run_nodejs_script</code>, <code>derive_file</code>, <code>npm_install</code>, <code>run_npx</code>, <code>run_installed_script</code>, <code>run_package_script</code>, <code>list_packages</code>, <code>list_package_scripts</code>, <code>list_scripts</code>, <code>get_script_run</code></p>
 <h3 id="browser-automation">Browser Automation</h3>
 <p>Drive a headless Chromium via Playwright scripts. Heavy — only useful for gezels that genuinely need browser work.</p>
 <p>Tools: <code>run_playwright_script</code></p>

@@ -34,17 +34,21 @@ Every [scorecard](https://gezel.com/docs/model-scorecard/) round that ran this m
 
 ## Docbench
 
-How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-11-11 on llama.cpp: **56** (95% range 53–58, band 5). DocBlocks could use 95% of its answers.
+How well this build does DocBlocks’ document work, judged from 0 to 100 in the [docbench](https://gezel.com/docs/docbench/) round of 2026-12-09 on llama.cpp: **62** (95% range 60–64, band 6). DocBlocks could use 96% of its answers.
 
 | Group | Score | 95% range |
 | --- | --- | --- |
-| Review and feedback | 30 | 26–34 |
-| Writing new content | 74 | 70–78 |
-| Diagrams and illustrations | 51 | 40–61 |
-| Presentations | 75 | 71–78 |
-| Study aids | 56 | 53–58 |
-| Narration cleanup | 71 | 66–77 |
+| Review and feedback | 37 | 31–43 |
+| Writing new content | 76 | 72–79 |
+| Diagrams and illustrations | 63 | 57–69 |
+| Presentations | 75 | 70–79 |
+| Study aids | 64 | 61–67 |
+| Narration cleanup | 83 | 77–89 |
 
-In general review it found, per document, 1.3 small fixes, 0.3 moderate changes and 0.0 substantial ones, and added 1.3 trivial and 0.8 wrong suggestions.
+In general review it found, per document, 1.0 small fixes, 0.5 moderate changes and 0.3 substantial ones, and added 1.5 trivial and 0.5 wrong suggestions.
+
+Earlier results for this build, measured before the one above under their own round’s tests, reviewer and Gezel version:
+
+- 2026-11-11, pack 0.2.1: 56
 
 [The model’s own page](https://ollama.com/library/qwen3.5) · [Every model](https://gezel.com/docs/model-catalog/) · [Model scorecard](https://gezel.com/docs/model-scorecard/)
